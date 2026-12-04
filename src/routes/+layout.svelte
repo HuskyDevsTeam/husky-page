@@ -1,6 +1,7 @@
 <script>
 	import Header from './sections/Header.svelte';
 	import Footer from './sections/Footer.svelte';
+	import SnowEffect from '$lib/components/SnowEffect.svelte';
 	import '../app.css';
 	import { setContext } from 'svelte';
 	import { writable } from 'svelte/store';
@@ -53,6 +54,7 @@
 </script>
 
 <div class="app bg-[var(--color-surface-secondary)]">
+	<SnowEffect />
 	<Header />
 
 	<main>
