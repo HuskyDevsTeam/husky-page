@@ -76,7 +76,7 @@ export const dict = {
 			card_description_11:
 				'Over 20 years building comprehensive engineering solutions for clients in mining, energy, and industry.',
 			card_title_12: "JoJo'store",
-			card_description_12: 'Online sportswear e-commerce',
+			card_description_12: 'Online sportswear e-commerce powered by Marmoteo',
 			card_title_13: 'Aventura Python con Toñito',
 			card_description_13: 'Interactive Python learning game',
 			card_button_1: 'GitHub',
@@ -487,7 +487,7 @@ export const dict = {
 			card_description_11:
 				'Más de 20 años construyendo soluciones integrales para clientes en minería, energía e industria.',
 			card_title_12: "JoJo'store",
-			card_description_12: 'Tienda en línea de camisetas deportivas',
+			card_description_12: 'Tienda en línea de camisetas deportivas impulsada por Marmoteo',
 			card_title_13: 'Aventura Python con Toñito',
 			card_description_13: 'Juego interactivo para aprender Python',
 			card_button_1: 'GitHub',
