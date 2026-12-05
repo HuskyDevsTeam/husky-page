@@ -1,4 +1,5 @@
 <script>
+	import { afterNavigate } from '$app/navigation';
 	import logo from '$lib/images/logo.svg';
 	import logoInvert from '$lib/images/logo-invert.svg';
 	import { dict } from '$lib/utils/dict';
@@ -20,7 +21,19 @@
 	const toggleMenu = () => {
 		openMenu = !openMenu;
 	};
+
+	const handleWindowKeyDown = (/** @type {KeyboardEvent} */ event) => {
+		if (openMenu && event.key === 'Escape') {
+			openMenu = false;
+		}
+	};
+
+	afterNavigate(() => {
+		openMenu = false;
+	});
 </script>
+
+<svelte:window on:keydown={handleWindowKeyDown} />
 
 <header
 	id="header"
