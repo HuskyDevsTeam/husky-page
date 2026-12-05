@@ -151,6 +151,9 @@ export const dict = {
 			common: {
 				deliverablesTitle: 'What is included',
 				idealForTitle: 'Ideal for',
+				techStackTitle: 'Core technologies',
+				relatedProjectsTitle: 'Real projects built by our team',
+				highlights: ['4+ years experience', '100% custom code', 'SEO & mobile ready'],
 				processTitle: 'How we work',
 				processSteps: [
 					{
@@ -191,6 +194,9 @@ export const dict = {
 				metaDescription:
 					'We build fast, SEO-ready corporate websites and custom web applications designed to attract organic traffic and convert visitors into clients.',
 				overline: 'Web Development Service',
+				imageAlt: 'Custom responsive web development and UI illustration',
+				techStack: ['SvelteKit', 'React', 'Vue', 'TypeScript', 'Tailwind CSS', 'Technical SEO'],
+				relatedProjects: ['contractor2000', 'libling'],
 				h1: 'Custom Web Development Built to Convert Clients',
 				intro:
 					'Your website is your primary sales channel. We design and engineer fast, mobile-first corporate websites and web applications using modern frameworks, clean semantic HTML, and technical SEO from day one.',
@@ -230,6 +236,9 @@ export const dict = {
 				metaDescription:
 					'Launch a fast, conversion-focused online store with custom catalog management, mobile checkout, and payment integrations built by Husky Devs.',
 				overline: 'E-commerce Solutions',
+				imageAlt: 'Custom e-commerce and online store development illustration',
+				techStack: ['SvelteKit', 'React', 'Node.js', 'PostgreSQL', 'Payment APIs', 'Product SEO'],
+				relatedProjects: ['jojostore', 'monstergarage'],
 				h1: 'Custom Online Stores Designed to Sell 24/7',
 				intro:
 					'We develop tailored e-commerce platforms that make browsing effortless on mobile and desktop, streamline inventory and order management, and connect seamlessly with your preferred payment and shipping workflows.',
@@ -269,6 +278,16 @@ export const dict = {
 				metaDescription:
 					'Scalable backend systems, REST APIs, databases, and internal automation software engineered with Node.js, Python/Django, Laravel, and PostgreSQL.',
 				overline: 'Backend & Custom Software',
+				imageAlt: 'Backend APIs, cloud servers, and database architecture illustration',
+				techStack: [
+					'Node.js',
+					'Python / Django',
+					'PHP / Laravel',
+					'PostgreSQL',
+					'MongoDB',
+					'Docker'
+				],
+				relatedProjects: ['contractor2000', 'libling'],
 				h1: 'Scalable APIs, Databases & Custom Business Software',
 				intro:
 					'When off-the-shelf tools slow your team down, we engineer reliable backend architectures, REST APIs, and internal web systems that connect your data, automate workflows, and scale securely.',
@@ -308,6 +327,15 @@ export const dict = {
 				metaDescription:
 					'Custom iOS and Android mobile applications designed for usability, speed, and reliable backend integration. Turn your app idea into a launched product.',
 				overline: 'Mobile App Development',
+				imageAlt: 'iOS and Android custom mobile application illustration',
+				techStack: [
+					'iOS & Android',
+					'REST APIs',
+					'Push Notifications',
+					'UX/UI Prototyping',
+					'Node.js'
+				],
+				relatedProjects: ['tonito', 'jojostore'],
 				h1: 'Custom iOS & Android Mobile Apps Built for Real Users',
 				intro:
 					'We design and develop custom mobile applications focused on intuitive user journeys, responsive interfaces, and rock-solid synchronization with your server APIs.',
@@ -531,6 +559,9 @@ export const dict = {
 			common: {
 				deliverablesTitle: 'Qué incluye el servicio',
 				idealForTitle: 'Ideal para',
+				techStackTitle: 'Tecnologías clave',
+				relatedProjectsTitle: 'Proyectos reales desarrollados por el equipo',
+				highlights: ['4+ años de experiencia', 'Código 100% a medida', 'Listo para SEO y móvil'],
 				processTitle: 'Cómo trabajamos',
 				processSteps: [
 					{
@@ -572,6 +603,9 @@ export const dict = {
 				metaDescription:
 					'Diseñamos y desarrollamos páginas web rápidas, optimizadas para SEO en Google y enfocadas en convertir visitas en clientes reales para tu empresa.',
 				overline: 'Servicio de Desarrollo Web',
+				imageAlt: 'Ilustración de desarrollo web responsivo y diseño de interfaces',
+				techStack: ['SvelteKit', 'React', 'Vue', 'TypeScript', 'Tailwind CSS', 'SEO Técnico'],
+				relatedProjects: ['contractor2000', 'libling'],
 				h1: 'Desarrollo Web Profesional Diseñado para Captar Clientes',
 				intro:
 					'Tu sitio web es tu principal carta de presentación y canal de ventas. Construimos páginas web corporativas y aplicaciones web rápidas, adaptadas a móvil y estructuradas con SEO técnico desde el primer día.',
@@ -611,6 +645,16 @@ export const dict = {
 				metaDescription:
 					'Lanza tu tienda online rápida y optimizada para vender 24/7. Catálogo gestionable, experiencia móvil impecable e integración de pagos con Husky Devs.',
 				overline: 'Soluciones E-commerce',
+				imageAlt: 'Ilustración de tienda online y comercio electrónico a medida',
+				techStack: [
+					'SvelteKit',
+					'React',
+					'Node.js',
+					'PostgreSQL',
+					'Pasarelas de Pago',
+					'SEO de Catálogo'
+				],
+				relatedProjects: ['jojostore', 'monstergarage'],
 				h1: 'Tiendas Online a Medida Pensadas para Vender 24/7',
 				intro:
 					'Desarrollamos plataformas de comercio electrónico rápidas tanto en móvil como en escritorio, con gestión simple de inventario y pedidos, adaptadas a tus métodos de pago y despacho.',
@@ -650,6 +694,16 @@ export const dict = {
 				metaDescription:
 					'Ingeniería de backend, APIs REST, bases de datos y sistemas internos a medida con Node.js, Python/Django, Laravel y PostgreSQL para automatizar tu empresa.',
 				overline: 'Backend y Software a Medida',
+				imageAlt: 'Ilustración de APIs, servidores en la nube y arquitectura de bases de datos',
+				techStack: [
+					'Node.js',
+					'Python / Django',
+					'PHP / Laravel',
+					'PostgreSQL',
+					'MongoDB',
+					'Docker'
+				],
+				relatedProjects: ['contractor2000', 'libling'],
 				h1: 'APIs Escalables, Bases de Datos y Software Empresarial a Medida',
 				intro:
 					'Cuando las herramientas genéricas frenan tu operación, desarrollamos arquitecturas de servidor, APIs REST y sistemas web internos que conectan tus datos y automatizan procesos de forma segura.',
@@ -689,6 +743,15 @@ export const dict = {
 				metaDescription:
 					'Creamos aplicaciones móviles a medida para iOS y Android conectadas a tus sistemas, enfocadas en experiencia de usuario, fluidez y estabilidad.',
 				overline: 'Desarrollo de Apps Móviles',
+				imageAlt: 'Ilustración de aplicaciones móviles iOS y Android a medida',
+				techStack: [
+					'iOS y Android',
+					'APIs REST',
+					'Notificaciones Push',
+					'Prototipado UX/UI',
+					'Node.js'
+				],
+				relatedProjects: ['tonito', 'jojostore'],
 				h1: 'Aplicaciones Móviles iOS y Android Pensadas para tus Usuarios',
 				intro:
 					'Diseñamos y programamos aplicaciones móviles a medida con interfaces claras, flujos intuitivos y sincronización segura en tiempo real con tu backend.',

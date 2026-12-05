@@ -42,8 +42,8 @@
 		<Breadcrumbs {homeHref} {homeLabel} routes={[{ name: doc.title, url: currentPath }]} />
 		<div class="flex flex-col md:gap-8 gap-6 items-start justify-start w-full pb-8">
 			<div class="flex flex-col gap-2">
-				<h1 class="headline-small-semibold text-color-primary">{doc.title}</h1>
-				<p class="label-medium-regular text-color-secondary">{doc.update}</p>
+				<h1 class="headline-small-semibold text-color-primary text-left">{doc.title}</h1>
+				<p class="label-medium-regular text-color-secondary text-left">{doc.update}</p>
 			</div>
 			{#if type === 'terms'}
 				<div
