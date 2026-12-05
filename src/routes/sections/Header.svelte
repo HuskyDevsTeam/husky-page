@@ -41,7 +41,7 @@
 >
 	<nav
 		aria-label="Primary"
-		class="px-[32px] xl:px-0 flex flex-row-reverse md:flex-row items-center justify-between text-base leading-6 tracking-wide h-[68px] xl:max-w-[1288px] grow gap-6"
+		class="px-5 md:px-8 flex flex-row-reverse md:flex-row items-center justify-between text-base leading-6 tracking-wide h-[68px] xl:max-w-[1288px] grow gap-6"
 	>
 		<div class="xl:hidden {menuMobileClass} overflow-y-scroll">
 			<button type="button" aria-label={glosary.layout.close_menu_label} on:click={toggleMenu}>
@@ -54,7 +54,6 @@
 			<a href={getHomeAnchor($lang, 'services')} on:click={toggleMenu}>
 				{glosary.layout.nav_item_3}
 			</a>
-			<a href={getHomeAnchor($lang, 'tech')} on:click={toggleMenu}>{glosary.layout.nav_item_4}</a>
 			<a href={getHomeAnchor($lang, 'team')} on:click={toggleMenu}>{glosary.layout.nav_item_5}</a>
 			<a href={getHomeAnchor($lang, 'contact')} on:click={toggleMenu}>
 				{glosary.layout.nav_item_6}
@@ -77,8 +76,8 @@
 			<MenuOutline color={'var(--color-icon-primary-invert)'} size={20} />
 		</button>
 		<!-- real navbar -->
-		<div class="flex flex-row gap-10 items-center md:grow">
-			<a href={homeHref} aria-label="Husky Devs">
+		<div class="flex flex-row gap-8 xl:gap-10 items-center md:grow">
+			<a href={homeHref} aria-label="Husky Devs" class="shrink-0">
 				<img
 					class="w-[100px] h-[32px]"
 					width="100"
@@ -87,7 +86,7 @@
 					alt="Husky Devs"
 				/>
 			</a>
-			<ul class="xl:flex flex-row hidden">
+			<ul class="xl:flex flex-row hidden items-center whitespace-nowrap">
 				<li class="px-4 py-6">
 					<a href={getHomeAnchor($lang, 'work')}>{glosary.layout.nav_item_1}</a>
 				</li>
@@ -98,9 +97,6 @@
 					<a href={getHomeAnchor($lang, 'services')}>{glosary.layout.nav_item_3}</a>
 				</li>
 				<li class="px-4 py-6">
-					<a href={getHomeAnchor($lang, 'tech')}>{glosary.layout.nav_item_4}</a>
-				</li>
-				<li class="px-4 py-6">
 					<a href={getHomeAnchor($lang, 'team')}>{glosary.layout.nav_item_5}</a>
 				</li>
 				<li class="px-4 py-6">
@@ -109,7 +105,7 @@
 			</ul>
 		</div>
 		<!-- social list and functions -->
-		<div class="md:flex hidden flex-row gap-10 p-1 items-center justify-center">
+		<div class="md:flex hidden flex-row gap-8 xl:gap-10 p-1 items-center justify-center shrink-0">
 			<ThemeSelector />
 			<LanguageSelector />
 			<a
