@@ -196,7 +196,7 @@ export const dict = {
 				metaTitle: 'Custom Web Development & Corporate Websites | Husky Devs',
 				metaDescription:
 					'We build fast, SEO-ready corporate websites and custom web applications designed to attract organic traffic and convert visitors into clients.',
-				overline: 'Web Development Service',
+				overline: 'Web Development',
 				imageAlt: 'Software developer and UX designer collaborating on a web project',
 				techStack: ['SvelteKit', 'React', 'Vue', 'TypeScript', 'Tailwind CSS', 'Technical SEO'],
 				relatedProjects: ['contractor2000', 'libling'],
@@ -238,7 +238,7 @@ export const dict = {
 				metaTitle: 'Custom E-commerce & Online Store Development | Husky Devs',
 				metaDescription:
 					'Launch a fast, conversion-focused online store with custom catalog management, mobile checkout, and payment integrations built by Husky Devs.',
-				overline: 'E-commerce Solutions',
+				overline: 'E-commerce',
 				imageAlt: 'Person paying online with a card and laptop for an e-commerce store',
 				techStack: ['SvelteKit', 'React', 'Node.js', 'PostgreSQL', 'Payment APIs', 'Product SEO'],
 				relatedProjects: ['jojostore', 'monstergarage'],
@@ -280,7 +280,7 @@ export const dict = {
 				metaTitle: 'Custom Software, APIs & Backend Development | Husky Devs',
 				metaDescription:
 					'Scalable backend systems, REST APIs, databases, and internal automation software engineered with Node.js, Python/Django, Laravel, and PostgreSQL.',
-				overline: 'Backend & Custom Software',
+				overline: 'APIs & Backend',
 				imageAlt: 'Backend software engineer coding APIs across dual monitors',
 				techStack: [
 					'Node.js',
@@ -329,7 +329,7 @@ export const dict = {
 				metaTitle: 'Custom Mobile App Development for iOS & Android | Husky Devs',
 				metaDescription:
 					'Custom iOS and Android mobile applications designed for usability, speed, and reliable backend integration. Turn your app idea into a launched product.',
-				overline: 'Mobile App Development',
+				overline: 'Mobile Apps',
 				imageAlt: 'Person smiling while testing a mobile application on a smartphone',
 				techStack: [
 					'iOS & Android',
@@ -608,7 +608,7 @@ export const dict = {
 				metaTitle: 'Desarrollo Web Corporativo y Páginas a Medida | Husky Devs',
 				metaDescription:
 					'Diseñamos y desarrollamos páginas web rápidas, optimizadas para SEO en Google y enfocadas en convertir visitas en clientes reales para tu empresa.',
-				overline: 'Servicio de Desarrollo Web',
+				overline: 'Desarrollo Web',
 				imageAlt: 'Desarrollador y diseñadora colaborando en un proyecto web',
 				techStack: ['SvelteKit', 'React', 'Vue', 'TypeScript', 'Tailwind CSS', 'SEO Técnico'],
 				relatedProjects: ['contractor2000', 'libling'],
@@ -650,7 +650,7 @@ export const dict = {
 				metaTitle: 'Desarrollo de Tiendas Online y E-commerce a Medida | Husky Devs',
 				metaDescription:
 					'Lanza tu tienda online rápida y optimizada para vender 24/7. Catálogo gestionable, experiencia móvil impecable e integración de pagos con Husky Devs.',
-				overline: 'Soluciones E-commerce',
+				overline: 'Tiendas Online',
 				imageAlt: 'Persona comprando en línea con tarjeta y laptop en una tienda online',
 				techStack: [
 					'SvelteKit',
@@ -699,7 +699,7 @@ export const dict = {
 				metaTitle: 'Software a Medida, APIs y Sistemas Backend | Husky Devs',
 				metaDescription:
 					'Ingeniería de backend, APIs REST, bases de datos y sistemas internos a medida con Node.js, Python/Django, Laravel y PostgreSQL para automatizar tu empresa.',
-				overline: 'Backend y Software a Medida',
+				overline: 'APIs y Backend',
 				imageAlt: 'Ingeniero backend programando APIs en una estación con doble monitor',
 				techStack: [
 					'Node.js',
@@ -748,7 +748,7 @@ export const dict = {
 				metaTitle: 'Desarrollo de Aplicaciones Móviles iOS y Android | Husky Devs',
 				metaDescription:
 					'Creamos aplicaciones móviles a medida para iOS y Android conectadas a tus sistemas, enfocadas en experiencia de usuario, fluidez y estabilidad.',
-				overline: 'Desarrollo de Apps Móviles',
+				overline: 'Apps Móviles',
 				imageAlt: 'Persona usando una aplicación móvil desde un smartphone',
 				techStack: [
 					'iOS y Android',

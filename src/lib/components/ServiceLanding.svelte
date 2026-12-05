@@ -141,7 +141,7 @@
 			<div class="grid grid-cols-1 xl:grid-cols-12 gap-10 xl:gap-12 items-center">
 				<header class="xl:col-span-7 flex flex-col gap-5 items-start text-left">
 					<span
-						class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#07B0B1]/15 border border-[#07B0B1]/35 body-overline-medium text-color-brand"
+						class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#07B0B1]/15 border border-[#07B0B1]/35 body-overline-small md:body-overline-medium whitespace-nowrap text-color-brand"
 					>
 						<span class="w-2 h-2 rounded-full bg-[#07B0B1]" aria-hidden="true"></span>
 						<span>{service.overline}</span>
