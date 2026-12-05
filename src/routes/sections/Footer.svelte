@@ -12,6 +12,7 @@
 	$: glosary = dict[$lang];
 	$: privacyHref = getLocalizedRoute('/privacy', $lang);
 	$: termsHref = getLocalizedRoute('/terms', $lang);
+	$: marmoteoHref = getLocalizedRoute('/marmoteo', $lang);
 </script>
 
 <footer class="flex flex-row items-center justify-center">
@@ -54,6 +55,11 @@
 			<li>
 				<a href={getHomeAnchor($lang, 'contact')} class="label-large-medium">
 					{glosary.layout.nav_item_6}
+				</a>
+			</li>
+			<li>
+				<a href={marmoteoHref} class="label-large-medium text-color-brand">
+					{glosary.layout.nav_marmoteo}
 				</a>
 			</li>
 		</ul>

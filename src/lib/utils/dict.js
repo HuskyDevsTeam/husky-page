@@ -18,6 +18,7 @@ export const dict = {
 			nav_item_4: 'Technologies',
 			nav_item_5: 'Team',
 			nav_item_6: 'Contact',
+			nav_marmoteo: 'Marmoteo',
 			theme_tooltip_1: 'Theme',
 			lang_tooltip_1: 'Language',
 			social_tooltip_1: 'Facebook',
@@ -42,6 +43,7 @@ export const dict = {
 			article_text:
 				'We build high-performance websites, e-commerce platforms, APIs, and mobile apps tailored to help your business attract customers and scale.',
 			article_button: "Let's talk",
+			marmoteo_button: 'Explore Marmoteo',
 			whatsapp_text:
 				'Hello Husky Devs! I would like to discuss a software or web development project.'
 		},
@@ -408,6 +410,130 @@ export const dict = {
 			paragraph_4:
 				'You may request the update or deletion of any inquiry correspondence you have shared with our team at any time by writing to ',
 			paragraph_mailto: 'huskydevsteam@gmail.com'
+		},
+		marmoteo: {
+			metaTitle: 'Marmoteo | Online Sales & Commerce Platform by Husky Devs',
+			metaDescription:
+				'Launch and manage your online store, installment checkout, POS, multi-warehouse inventory, and finances on app.marmoteo.com — customizable to your workflow by Husky Devs.',
+			slug: '/marmoteo',
+			overline: 'OWN SOFTWARE',
+			homeTitle: 'Marmoteo: ready-to-sell online commerce built for businesses of every size',
+			homeDescription:
+				'Our own commerce and operations platform running at app.marmoteo.com: online storefront, installment checkout, POS, multi-warehouse inventory, and finances in one workspace — plus custom features tailored by Husky Devs around your workflow.',
+			homeSegments: [
+				{
+					title: 'Established platform, ready today',
+					description:
+						'Storefront with custom subdomain, catalog, discounts, customer portal, POS, purchases, and accounting without waiting months for a build from scratch.'
+				},
+				{
+					title: 'Open to custom workflows',
+					description:
+						'Need rules unique to your operation? Our Husky Devs engineering team builds new features inside Marmoteo tailored to how your business works.'
+				}
+			],
+			heroPrimaryCta: 'Open app.marmoteo.com',
+			heroSecondaryCta: 'Details & capabilities',
+			liveProofOverline: 'LIVE PRODUCTION STORE',
+			liveProofTitle: "JoJo'store",
+			liveProofDescription: 'Sportswear e-commerce running live on jojo-store.marmoteo.com',
+			liveProofButton: 'Visit live store',
+			landingH1: 'Sell online and run operations from one place with Marmoteo',
+			landingIntro:
+				'Designed by Husky Devs for small shops, multi-branch retail, and growing enterprises. Marmoteo combines an established commercial suite at app.marmoteo.com with the flexibility to build custom capabilities around your business workflows.',
+			landingSecondaryCta: 'Compare solutions',
+			requestSystemCta: 'Request your workspace',
+			talkTeamCta: 'Talk about custom workflows',
+			showcaseToggleAdmin: 'Operations Panel',
+			showcaseToggleCheckout: 'Installment Checkout',
+			modulesOverline: 'ESTABLISHED ARCHITECTURE',
+			modulesTitle: 'Everything included inside your Marmoteo workspace',
+			modules: [
+				{
+					title: 'Online Storefront & Step Checkout',
+					description:
+						'Public catalog with categories and collections, customer portal, verified reviews, store balance credit, coupons, and multi-currency display (USD / VES).'
+				},
+				{
+					title: 'Installments, Payments & Quotations',
+					description:
+						'Sell upfront or configure interest-free installment plans, verify payment receipts, apply automatic exchange rates, and share public quotations.'
+				},
+				{
+					title: 'POS, Orders & Multi-Warehouse Stock',
+					description:
+						'Unify in-store point of sale and online orders, manage returns, track warehouse stock movements, and coordinate supplier purchases.'
+				},
+				{
+					title: 'Finance, Customers, Agenda & Payroll',
+					description:
+						'Accounts receivable and payable, expenses, accounting statements, tax ledgers, appointment scheduling, support tickets, and team payroll.'
+				}
+			],
+			customTitle: 'Established core, open to custom client workflows',
+			customDescription:
+				'Unlike rigid closed platforms, Marmoteo has a solid operational base while staying open to bespoke engineering. When your company needs custom checkout steps, industry pricing, or external API integrations, Husky Devs builds them cleanly.',
+			compareOverline: 'CHOOSE YOUR PATH',
+			compareTitle: 'Marmoteo at app.marmoteo.com vs. 100% Bespoke Development',
+			compareCards: [
+				{
+					featured: true,
+					overline: 'READY PLATFORM · APP.MARMOTEO.COM',
+					title: 'Marmoteo (and custom extensions)',
+					description:
+						'Ideal for businesses of any size that want to start selling quickly on a tested platform with room to grow.',
+					items: [
+						'Dedicated workspace & storefront under your own slug or domain',
+						'Online storefront, installment plans, POS, inventory & finance included',
+						'Direct access to request your system at app.marmoteo.com',
+						'Open to custom Husky Devs modules adapted to your workflows'
+					]
+				},
+				{
+					featured: false,
+					overline: 'BESPOKE SOFTWARE ENGINEERING',
+					title: '100% Custom E-commerce by Husky Devs',
+					description:
+						'Ideal when your company requires a standalone product from scratch, proprietary code ownership, or deep legacy ERP integration.',
+					items: [
+						'Dedicated architecture built line by line for unique requirements',
+						'Full ownership of a custom codebase outside a multi-workspace SaaS',
+						'Custom API gateways, native mobile apps, and external infrastructure',
+						'Direct engineering consulting at /services/ecommerce'
+					]
+				}
+			],
+			faqsTitle: 'Frequently asked questions about Marmoteo',
+			faqs: [
+				{
+					question: 'What kind of businesses is Marmoteo built for?',
+					answer:
+						'Marmoteo supports businesses of all sizes: from entrepreneurs launching their first online catalog to commercial stores handling physical POS, multiple warehouses, installment sales, quotations, and accounting.'
+				},
+				{
+					question: 'How do I start using Marmoteo at app.marmoteo.com?',
+					answer:
+						'Visit app.marmoteo.com to open your existing business workspace or launch the workspace request wizard to configure your store slug, instance, and access in minutes.'
+				},
+				{
+					question: 'Can Husky Devs add features tailored to our workflow?',
+					answer:
+						'Yes. Marmoteo already has a well-established commercial and operational structure, and our engineering team regularly builds new modules or custom rules based on real client workflows.'
+				},
+				{
+					question: 'Is there a live store already powered by Marmoteo?',
+					answer:
+						"Yes. JoJo'store operates live on Marmoteo at jojo-store.marmoteo.com as an online sportswear storefront."
+				}
+			],
+			ecomCalloutOverline: 'READY TO SELL · OWN PRODUCT',
+			ecomCalloutTitle: 'Prefer to launch faster without waiting for a build from scratch?',
+			ecomCalloutDescription:
+				'Explore Marmoteo (app.marmoteo.com): our online sales, installment checkout, POS, and inventory platform already powering live stores like JoJo’store — and extendable to your business workflows.',
+			ecomCalloutPrimary: 'Go to app.marmoteo.com',
+			ecomCalloutSecondary: 'Explore Marmoteo',
+			whatsappText:
+				'Hello Husky Devs! I want to learn more about Marmoteo and discuss custom features for my business workflow.'
 		}
 	},
 	es: {
@@ -429,6 +555,7 @@ export const dict = {
 			nav_item_4: 'Tecnologías',
 			nav_item_5: 'Equipo',
 			nav_item_6: 'Contacto',
+			nav_marmoteo: 'Marmoteo',
 			theme_tooltip_1: 'Tema',
 			lang_tooltip_1: 'Idioma',
 			social_tooltip_1: 'Facebook',
@@ -453,6 +580,7 @@ export const dict = {
 			article_text:
 				'Diseñamos y desarrollamos sitios web de alto rendimiento, tiendas online, APIs y aplicaciones móviles pensadas para captar clientes y hacer crecer tu negocio.',
 			article_button: 'Hablemos',
+			marmoteo_button: 'Conoce Marmoteo',
 			whatsapp_text:
 				'Hola Husky Devs, me gustaría conversar sobre un proyecto de desarrollo web o software.'
 		},
@@ -827,6 +955,130 @@ export const dict = {
 			paragraph_4:
 				'Puedes solicitar la actualización o eliminación de cualquier comunicación comercial que hayas compartido con nuestro equipo escribiendo a ',
 			paragraph_mailto: 'huskydevsteam@gmail.com'
+		},
+		marmoteo: {
+			metaTitle: 'Marmoteo | Software de Ventas en Línea de Husky Devs',
+			metaDescription:
+				'Lanza y administra tu tienda online, checkout con cuotas, punto de venta (POS), inventario multi-almacén y finanzas en app.marmoteo.com, adaptable a tus flujos con Husky Devs.',
+			slug: '/es/marmoteo',
+			overline: 'PRODUCTO PROPIO',
+			homeTitle: 'Marmoteo: ventas en línea y operación comercial para negocios de todo tamaño',
+			homeDescription:
+				'Nuestra plataforma propia en app.marmoteo.com integra tienda online, checkout con cuotas, punto de venta, inventario multi-almacén y finanzas — con apertura de Husky Devs para construir funciones nuevas basadas en los flujos de cada cliente.',
+			homeSegments: [
+				{
+					title: 'Base establecida, lista para operar',
+					description:
+						'Catálogo web con subdominio propio, cupones, portal de clientes, POS, compras, cotizaciones y finanzas sin partir de un desarrollo desde cero.'
+				},
+				{
+					title: 'Abierta a los flujos de tu negocio',
+					description:
+						'¿Tu operación necesita reglas particulares? En Husky Devs trabajamos nuevas funcionalidades sobre Marmoteo adaptadas a tu flujo real.'
+				}
+			],
+			heroPrimaryCta: 'Ir a app.marmoteo.com',
+			heroSecondaryCta: 'Capacidades y detalles',
+			liveProofOverline: 'TIENDA EN PRODUCCIÓN',
+			liveProofTitle: "JoJo'store",
+			liveProofDescription: 'Tienda en línea operativa hoy en jojo-store.marmoteo.com',
+			liveProofButton: 'Ver tienda en vivo',
+			landingH1: 'Vende en línea y centraliza tu operación desde Marmoteo',
+			landingIntro:
+				'Desarrollado por Husky Devs para emprendedores, comercios locales y empresas en expansión. Marmoteo ya cuenta con una forma y arquitectura establecidas en app.marmoteo.com, y nuestro equipo permanece abierto a incorporar funciones basadas en el flujo operativo de cada cliente.',
+			landingSecondaryCta: 'Comparar opciones',
+			requestSystemCta: 'Solicitar sistema en app.marmoteo.com',
+			talkTeamCta: 'Cotizar flujo a medida',
+			showcaseToggleAdmin: 'Panel Operativo',
+			showcaseToggleCheckout: 'Checkout en Cuotas',
+			modulesOverline: 'ARQUITECTURA ESTABLECIDA',
+			modulesTitle: 'Todo lo que integra tu espacio de trabajo en Marmoteo',
+			modules: [
+				{
+					title: 'Tienda Online y Checkout Paso a Paso',
+					description:
+						'Catálogo por categorías y colecciones, portal de clientes, reseñas, saldo a favor, cupones de descuento y visualización dual de moneda (USD / VES).'
+				},
+				{
+					title: 'Cuotas, Comprobantes y Cotizaciones',
+					description:
+						'Cobra de contado o configura planes en cuotas, aprueba pagos y comprobantes desde el panel, actualiza tasas de cambio y comparte cotizaciones públicas.'
+				},
+				{
+					title: 'Punto de Venta (POS), Pedidos e Inventario',
+					description:
+						'Unifica ventas físicas en POS y pedidos online, gestiona devoluciones, controla existencias por almacén y registra compras a proveedores.'
+				},
+				{
+					title: 'Finanzas, Clientes, Agenda y Nómina',
+					description:
+						'Cuentas por cobrar y pagar, gastos, estados financieros, libros e impuestos, agenda de citas, tickets de soporte y gestión de nómina.'
+				}
+			],
+			customTitle: 'Producto sólido, abierto a nuevas funciones por cliente',
+			customDescription:
+				'Marmoteo no te encierra en una caja rígida: partes de una plataforma probada y funcional, y cuando tu empresa requiere pasos de checkout especiales, reglas comerciales propias o integraciones específicas, en Husky Devs diseñamos esas extensiones sobre tus flujos.',
+			compareOverline: 'ELIGE LA RUTA IDEAL',
+			compareTitle: 'Marmoteo (app.marmoteo.com) vs. Desarrollo 100% a Medida',
+			compareCards: [
+				{
+					featured: true,
+					overline: 'PLATAFORMA LISTA · APP.MARMOTEO.COM',
+					title: 'Marmoteo (extensible a tu flujo)',
+					description:
+						'Ideal para negocios de cualquier tamaño que desean activar ventas en línea y gestión comercial de inmediato sobre una base sólida.',
+					items: [
+						'Tienda y portal dedicado bajo tu propio identificador o dominio',
+						'Tienda online, planes en cuotas, POS, almacenes y finanzas integradas',
+						'Acceso y solicitud directa de instancia desde app.marmoteo.com',
+						'Posibilidad de desarrollar funciones nuevas junto a Husky Devs'
+					]
+				},
+				{
+					featured: false,
+					overline: 'INGENIERÍA EXCLUSIVA DESDE CERO',
+					title: 'E-commerce 100% a Medida Husky Devs',
+					description:
+						'Ideal para empresas que necesitan código fuente exclusivo, arquitectura dedicada o integraciones profundas con sistemas internos existentes.',
+					items: [
+						'Software construido línea por línea para requerimientos únicos',
+						'Propiedad íntegra de un código independiente y dedicado',
+						'Integraciones API, ERPs internos o apps móviles complementarias',
+						'Asesoría técnica en /es/servicios/tiendas-online'
+					]
+				}
+			],
+			faqsTitle: 'Preguntas frecuentes sobre Marmoteo',
+			faqs: [
+				{
+					question: '¿Para qué tamaño de negocios está pensado Marmoteo?',
+					answer:
+						'Está diseñado para negocios de todo tamaño: desde marcas que inician con catálogo web hasta empresas con ventas en tienda física (POS), varios almacenes, ventas en cuotas, cotizaciones y control financiero.'
+				},
+				{
+					question: '¿Cómo empiezo o ingreso a Marmoteo en app.marmoteo.com?',
+					answer:
+						'Entrando a app.marmoteo.com puedes abrir el portal de tu negocio o iniciar el asistente para solicitar tu instancia y configurar tu tienda en pocos minutos.'
+				},
+				{
+					question: '¿Se pueden adaptar o crear funciones nuevas según mi flujo de trabajo?',
+					answer:
+						'Sí. Marmoteo ya tiene una forma y módulos establecidos, pero en Husky Devs siempre estamos abiertos a trabajar funciones nuevas adaptadas a los flujos particulares de cada cliente.'
+				},
+				{
+					question: '¿Dónde puedo ver una tienda real funcionando con Marmoteo?',
+					answer:
+						"JoJo'store ya opera en producción sobre Marmoteo en jojo-store.marmoteo.com con catálogo deportivo y ventas en línea."
+				}
+			],
+			ecomCalloutOverline: 'PRODUCTO PROPIO · LANZAMIENTO ÁGIL',
+			ecomCalloutTitle: '¿Quieres empezar a vender hoy sin esperar un desarrollo desde cero?',
+			ecomCalloutDescription:
+				'Conoce Marmoteo en app.marmoteo.com: nuestra plataforma de ventas en línea, pagos en cuotas, POS e inventario que ya impulsa tiendas reales como JoJo’store y que podemos adaptar a tus flujos.',
+			ecomCalloutPrimary: 'Ir a app.marmoteo.com',
+			ecomCalloutSecondary: 'Ver detalles de Marmoteo',
+			whatsappText:
+				'Hola Husky Devs, quiero conocer más sobre Marmoteo y evaluar funciones adaptadas al flujo de mi negocio.'
 		}
 	}
 };

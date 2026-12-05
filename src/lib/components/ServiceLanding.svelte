@@ -4,6 +4,7 @@
 	import { dict } from '$lib/utils/dict';
 	import { buildServiceSchemas } from '$lib/utils/seo';
 	import { getLocalizedRoute } from '$lib/utils/i18n';
+	import { getMarmoteoUrl } from '$lib/utils/marmoteo';
 	import {
 		CheckmarkCircleOutline,
 		LogoWhatsapp,
@@ -116,6 +117,8 @@
 	];
 
 	$: otherServices = allServices.filter((item) => item.key !== serviceKey);
+	$: marmoteoCalloutHref = getMarmoteoUrl('ecommerce_callout');
+	$: marmoteoLandingHref = getLocalizedRoute('/marmoteo', lang);
 	$: schemas = buildServiceSchemas({
 		lang,
 		serviceName: service.h1,
@@ -292,6 +295,42 @@
 						</div>
 					</div>
 				{/each}
+			</div>
+		</section>
+	{/if}
+
+	{#if serviceKey === 'ecommerce'}
+		<section
+			class="p-6 md:p-8 rounded-xl bg-[var(--color-surface-secondary)] border border-color-primary flex flex-col lg:flex-row lg:items-center justify-between gap-6"
+		>
+			<div class="flex flex-col gap-2 max-w-[680px]">
+				<p class="body-overline-medium text-color-brand">
+					{glosary.marmoteo.ecomCalloutOverline}
+				</p>
+				<h2 class="headline-small-semibold text-color-primary">
+					{glosary.marmoteo.ecomCalloutTitle}
+				</h2>
+				<p class="body-small-regular text-color-secondary leading-relaxed">
+					{glosary.marmoteo.ecomCalloutDescription}
+				</p>
+			</div>
+			<div class="flex flex-col sm:flex-row gap-3 shrink-0">
+				<a
+					href={marmoteoCalloutHref}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="button button-active button-large"
+				>
+					<span>{glosary.marmoteo.ecomCalloutPrimary}</span>
+					<OpenOutline color="var(--color-icon-primary-invert)" size={18} />
+				</a>
+				<a
+					href={marmoteoLandingHref}
+					class="button button-outline button-large !bg-[var(--color-surface-primary)]"
+				>
+					<span>{glosary.marmoteo.ecomCalloutSecondary}</span>
+					<ArrowForwardOutline color="var(--color-icon-brand)" size={16} />
+				</a>
 			</div>
 		</section>
 	{/if}

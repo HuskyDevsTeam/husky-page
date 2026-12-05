@@ -1475,8 +1475,9 @@ footer {
 }
 
 * {
-	transition: color 500ms ease-in-out;
-	transition: background 500ms ease-in-out;
+	transition:
+		color 500ms ease-in-out,
+		background-color 500ms ease-in-out;
 	box-sizing: border-box;
 	padding: 0px;
 	margin: 0px;
