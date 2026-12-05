@@ -3,135 +3,121 @@
 @tailwind utilities;
 
 @layer base {
-    /* Other Rules */
+	/* Other Rules */
 
-    /* Custom font */
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-ExtraLight.ttf') format('truetype');
-        font-weight: 200;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-Light.ttf') format('truetype');
-        font-weight: 300;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-Regular.ttf') format('truetype');
-        font-weight: 400;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-Medium.ttf') format('truetype');
-        font-weight: 500;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-SemiBold.ttf') format('truetype');
-        font-weight: 600;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-Bold.ttf') format('truetype');
-        font-weight: 700;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-Bold.ttf') format('truetype');
-        font-weight: 700;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-ExtraBold.ttf') format('truetype');
-        font-weight: 800;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-Black.ttf') format('truetype');
-        font-weight: 900;
-        font-style: normal;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-ExtraLightItalic.ttf') format('truetype');
-        font-weight: 200;
-        font-style: italic;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-LightItalic.ttf') format('truetype');
-        font-weight: 300;
-        font-style: italic;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-Italic.ttf') format('truetype');
-        font-weight: 400;
-        font-style: italic;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-MediumItalic.ttf') format('truetype');
-        font-weight: 500;
-        font-style: italic;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-SemiBoldItalic.ttf') format('truetype');
-        font-weight: 600;
-        font-style: italic;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-BoldItalic.ttf') format('truetype');
-        font-weight: 700;
-        font-style: italic;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-BoldItalic.ttf') format('truetype');
-        font-weight: 700;
-        font-style: italic;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-ExtraBoldItalic.ttf') format('truetype');
-        font-weight: 800;
-        font-style: italic;
-        font-display: swap;
-    }
-    @font-face {
-        font-family: 'SourceCodePro';
-        src: url('/font/SourceCodePro-BlackItalic.ttf') format('truetype');
-        font-weight: 900;
-        font-style: italic;
-        font-display: swap;
-    }
+	/* Custom font */
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-ExtraLight.ttf') format('truetype');
+		font-weight: 200;
+		font-style: normal;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-Light.ttf') format('truetype');
+		font-weight: 300;
+		font-style: normal;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-Regular.ttf') format('truetype');
+		font-weight: 400;
+		font-style: normal;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-Medium.ttf') format('truetype');
+		font-weight: 500;
+		font-style: normal;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-SemiBold.ttf') format('truetype');
+		font-weight: 600;
+		font-style: normal;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-Bold.ttf') format('truetype');
+		font-weight: 700;
+		font-style: normal;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-ExtraBold.ttf') format('truetype');
+		font-weight: 800;
+		font-style: normal;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-Black.ttf') format('truetype');
+		font-weight: 900;
+		font-style: normal;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-ExtraLightItalic.ttf') format('truetype');
+		font-weight: 200;
+		font-style: italic;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-LightItalic.ttf') format('truetype');
+		font-weight: 300;
+		font-style: italic;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-Italic.ttf') format('truetype');
+		font-weight: 400;
+		font-style: italic;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-MediumItalic.ttf') format('truetype');
+		font-weight: 500;
+		font-style: italic;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-SemiBoldItalic.ttf') format('truetype');
+		font-weight: 600;
+		font-style: italic;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-BoldItalic.ttf') format('truetype');
+		font-weight: 700;
+		font-style: italic;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-ExtraBoldItalic.ttf') format('truetype');
+		font-weight: 800;
+		font-style: italic;
+		font-display: swap;
+	}
+	@font-face {
+		font-family: 'SourceCodePro';
+		src: url('/font/SourceCodePro-BlackItalic.ttf') format('truetype');
+		font-weight: 900;
+		font-style: italic;
+		font-display: swap;
+	}
 }
 :root {
 	/* Fonts */
@@ -140,143 +126,142 @@
 	--font-family-title: 'SourceCodePro', monospace;
 
 	/* Brand colors */
-	--color-brand-aquamarine: #07B0B1;
-	--color-brand-midnight:#3E787F;
+	--color-brand-aquamarine: #07b0b1;
+	--color-brand-midnight: #3e787f;
 	--color-brand-onyx: #102233;
-	--color-brand-alice: #F9FAFB;
+	--color-brand-alice: #f9fafb;
 	/* Basic colors */
-	--color-emphasis-white-medium:#FFFFFFBD;
-	--color-emphasis-white-high:#FFFFFF;
-	--color-emphasis-white-disabled:#FFFFFF61;
-	--color-emphasis-black-medium:#00000099;
-	--color-emphasis-black-high:#000000DE;
-	--color-emphasis-black-disabled:#00000061;
-	--color-outline-primary:#0000001F;
-	--color-outline-invert:#FFFFFF61;
+	--color-emphasis-white-medium: #ffffffbd;
+	--color-emphasis-white-high: #ffffff;
+	--color-emphasis-white-disabled: #ffffff61;
+	--color-emphasis-black-medium: #00000099;
+	--color-emphasis-black-high: #000000de;
+	--color-emphasis-black-disabled: #00000061;
+	--color-outline-primary: #0000001f;
+	--color-outline-invert: #ffffff61;
 
-	--color-states-neutral-050:#F0FDF4;
-	--color-states-neutral-100:#F3F4F6;
-	--color-states-neutral-200:#E5E7EB;
-	--color-states-neutral-300:#D1D5D8;
-	--color-states-neutral-400:#9CA3AF;
-	--color-states-neutral-500:#6B7280;
-	--color-states-neutral-600:#4B5563;
-	--color-states-neutral-700:#374151;
-	--color-states-neutral-800:#0B1B33;
-	--color-states-neutral-900:#111827;
+	--color-states-neutral-050: #f0fdf4;
+	--color-states-neutral-100: #f3f4f6;
+	--color-states-neutral-200: #e5e7eb;
+	--color-states-neutral-300: #d1d5d8;
+	--color-states-neutral-400: #9ca3af;
+	--color-states-neutral-500: #6b7280;
+	--color-states-neutral-600: #4b5563;
+	--color-states-neutral-700: #374151;
+	--color-states-neutral-800: #0b1b33;
+	--color-states-neutral-900: #111827;
 
-	--color-states-info-050:#E2F1FF;
-	--color-states-info-100:#B9DCFE;
-	--color-states-info-200:#8BC7FE;
-	--color-states-info-300:#5AB0FD;
-	--color-states-info-400:#339FFD;
-	--color-states-info-500:#098FFB;
-	--color-states-info-600:#1780EC;
-	--color-states-info-700:#1D6ED8;
-	--color-states-info-800:#205DC6;
-	--color-states-info-900:#223DA6;
+	--color-states-info-050: #e2f1ff;
+	--color-states-info-100: #b9dcfe;
+	--color-states-info-200: #8bc7fe;
+	--color-states-info-300: #5ab0fd;
+	--color-states-info-400: #339ffd;
+	--color-states-info-500: #098ffb;
+	--color-states-info-600: #1780ec;
+	--color-states-info-700: #1d6ed8;
+	--color-states-info-800: #205dc6;
+	--color-states-info-900: #223da6;
 
-	--color-states-success-050:#F0FDF4;
-	--color-states-success-100:#DCFCE7;
-	--color-states-success-200:#BBF7D0;
-	--color-states-success-300:#86EFAC;
-	--color-states-success-400:#4ADE80;
-	--color-states-success-500:#22C55E;
-	--color-states-success-600:#16A34A;
-	--color-states-success-700:#15803D;
-	--color-states-success-800:#166534;
-	--color-states-success-900:#14532D;
+	--color-states-success-050: #f0fdf4;
+	--color-states-success-100: #dcfce7;
+	--color-states-success-200: #bbf7d0;
+	--color-states-success-300: #86efac;
+	--color-states-success-400: #4ade80;
+	--color-states-success-500: #22c55e;
+	--color-states-success-600: #16a34a;
+	--color-states-success-700: #15803d;
+	--color-states-success-800: #166534;
+	--color-states-success-900: #14532d;
 
-	--color-states-warning-050:#FFFBEB;
-	--color-states-warning-100:#FEF37C;
-	--color-states-warning-200:#FDE68A;
-	--color-states-warning-300:#FCD34D;
-	--color-states-warning-400:#FBBF24;
-	--color-states-warning-500:#F59E0B;
-	--color-states-warning-600:#D97706;
-	--color-states-warning-700:#B45309;
-	--color-states-warning-800:#92400E;
-	--color-states-warning-900:#78350F;
+	--color-states-warning-050: #fffbeb;
+	--color-states-warning-100: #fef37c;
+	--color-states-warning-200: #fde68a;
+	--color-states-warning-300: #fcd34d;
+	--color-states-warning-400: #fbbf24;
+	--color-states-warning-500: #f59e0b;
+	--color-states-warning-600: #d97706;
+	--color-states-warning-700: #b45309;
+	--color-states-warning-800: #92400e;
+	--color-states-warning-900: #78350f;
 
-	--color-states-error-050:#FEF2F2;
-	--color-states-error-100:#FEE2E2;
-	--color-states-error-200:#FECACA;
-	--color-states-error-300:#F87171;
-	--color-states-error-400:#EF4444;
-	--color-states-error-500:#EF4444;
-	--color-states-error-600:#DC2626;
-	--color-states-error-700:#B91C1C;
-	--color-states-error-800:#991B1B;
-	--color-states-error-900:#7F1D1D;
+	--color-states-error-050: #fef2f2;
+	--color-states-error-100: #fee2e2;
+	--color-states-error-200: #fecaca;
+	--color-states-error-300: #f87171;
+	--color-states-error-400: #ef4444;
+	--color-states-error-500: #ef4444;
+	--color-states-error-600: #dc2626;
+	--color-states-error-700: #b91c1c;
+	--color-states-error-800: #991b1b;
+	--color-states-error-900: #7f1d1d;
 
 	/* UI colors */
-	--color-surface-primary:var(--color-emphasis-white-high);
-	--color-surface-primary-invert:var(--color-brand-onyx);
-	--color-surface-brand:var(--color-brand-aquamarine);
-	--color-surface-secondary:var(--color-brand-alice);
-	--color-surface-contrast:var(--color-states-neutral-100);
+	--color-surface-primary: var(--color-emphasis-white-high);
+	--color-surface-primary-invert: var(--color-brand-onyx);
+	--color-surface-brand: var(--color-brand-aquamarine);
+	--color-surface-secondary: var(--color-brand-alice);
+	--color-surface-contrast: var(--color-states-neutral-100);
 
-	--color-text-brand:var(--color-brand-aquamarine);
-	--color-text-primary:var(--color-brand-onyx);
-	--color-text-secondary:var(--color-emphasis-black-medium);
-	--color-text-disabled:var(--color-emphasis-black-disabled);
-	--color-text-primary-invert:var(--color-emphasis-white-high);
-	--color-text-secondary-invert:var(--color-emphasis-white-medium);
-	--color-text-disabled-invert:var(--color-emphasis-white-disabled);
+	--color-text-brand: var(--color-brand-aquamarine);
+	--color-text-primary: var(--color-brand-onyx);
+	--color-text-secondary: var(--color-emphasis-black-medium);
+	--color-text-disabled: var(--color-emphasis-black-disabled);
+	--color-text-primary-invert: var(--color-emphasis-white-high);
+	--color-text-secondary-invert: var(--color-emphasis-white-medium);
+	--color-text-disabled-invert: var(--color-emphasis-white-disabled);
 
-	--color-border-brand:var(--color-brand-aquamarine);
-	--color-border-primary:var(--color-outline-primary);
-	--color-border-primary-invert:var(--color-outline-invert);
-	--color-border-error:var(--color-states-error-500);
-	
-	--color-icon-primary:var(--color-emphasis-black-medium);
-	--color-icon-disabled:var(--color-emphasis-black-disabled);
-	--color-icon-primary-invert:var(--color-emphasis-white-medium);
-	--color-icon-primary-invert-disabled:var(--color-emphasis-white-disabled);
-	--color-icon-brand:var(--color-brand-aquamarine);
-	--color-icon-neutral:var(--color-states-neutral-400);
+	--color-border-brand: var(--color-brand-aquamarine);
+	--color-border-primary: var(--color-outline-primary);
+	--color-border-primary-invert: var(--color-outline-invert);
+	--color-border-error: var(--color-states-error-500);
 
-	--color-nav:transparent;
-	--color-mask-primary:#FFFFFFB2;
-	--color-mask-secondary:#FFFFFFCC;
+	--color-icon-primary: var(--color-emphasis-black-medium);
+	--color-icon-disabled: var(--color-emphasis-black-disabled);
+	--color-icon-primary-invert: var(--color-emphasis-white-medium);
+	--color-icon-primary-invert-disabled: var(--color-emphasis-white-disabled);
+	--color-icon-brand: var(--color-brand-aquamarine);
+	--color-icon-neutral: var(--color-states-neutral-400);
 
+	--color-nav: transparent;
+	--color-mask-primary: #ffffffb2;
+	--color-mask-secondary: #ffffffcc;
 
 	/* Utilities */
-	--font-weight-extralight:200;
-	--font-weight-light:300;
-	--font-weight-regular:400;
-	--font-weight-medium:500;
-	--font-weight-semibold:600;
-	--font-weight-bold:700;
-	--font-weight-extrabold:800;
-	--font-weight-black:900;
+	--font-weight-extralight: 200;
+	--font-weight-light: 300;
+	--font-weight-regular: 400;
+	--font-weight-medium: 500;
+	--font-weight-semibold: 600;
+	--font-weight-bold: 700;
+	--font-weight-extrabold: 800;
+	--font-weight-black: 900;
 
-	--font-size-xs:12px;
-	--font-size-sm:14px;
-	--font-size-md:16px;
-	--font-size-lg:18px;
-	--font-size-xl:20px;
-	--font-size-2xl:24px;
-	--font-size-3xl:28px;
-	--font-size-4xl:32px;
-	--font-size-5xl:36px;
-	--font-size-6xl:10px;
-	--font-size-7xl:44px;
-	--font-size-8xl:52px;
+	--font-size-xs: 12px;
+	--font-size-sm: 14px;
+	--font-size-md: 16px;
+	--font-size-lg: 18px;
+	--font-size-xl: 20px;
+	--font-size-2xl: 24px;
+	--font-size-3xl: 28px;
+	--font-size-4xl: 32px;
+	--font-size-5xl: 36px;
+	--font-size-6xl: 10px;
+	--font-size-7xl: 44px;
+	--font-size-8xl: 52px;
 
-	--font-leading-xs:16px;
-	--font-leading-sm:18px;
-	--font-leading-md:20px;
-	--font-leading-lg:24px;
-	--font-leading-xl:28px;
-	--font-leading-2xl:32px;
-	--font-leading-3xl:36px;
-	--font-leading-4xl:40px;
-	--font-leading-5xl:44px;
-	--font-leading-6xl:48px;
-	--font-leading-7xl:56px;
+	--font-leading-xs: 16px;
+	--font-leading-sm: 18px;
+	--font-leading-md: 20px;
+	--font-leading-lg: 24px;
+	--font-leading-xl: 28px;
+	--font-leading-2xl: 32px;
+	--font-leading-3xl: 36px;
+	--font-leading-4xl: 40px;
+	--font-leading-5xl: 44px;
+	--font-leading-6xl: 48px;
+	--font-leading-7xl: 56px;
 
-	--letter-spacing-xs:-0.25px;
+	--letter-spacing-xs: -0.25px;
 	--letter-spacing-sm: 0px;
 	--letter-spacing-md: 0.1px;
 	--letter-spacing-lg: 0.15px;
@@ -284,28 +269,28 @@
 	--letter-spacing-2xl: 0.5;
 	--letter-spacing-3xl: 4px;
 
-	--radius-rounded:8px;
+	--radius-rounded: 8px;
 
-	--spacing-xs:4px;
-	--spacing-sm:8px;
-	--spacing-md:12px;
-	--spacing-lg:16px;
-	--spacing-xl:20px;
-	--spacing-2xl:24px;
-	--spacing-3xl:28px;
-	--spacing-4xl:32px;
-	--spacing-5xl:40px;
-	--spacing-6xl:48px;
-	--spacing-7xl:56px;
-	--spacing-8xl:80px;
-	--spacing-9xl:128px;
+	--spacing-xs: 4px;
+	--spacing-sm: 8px;
+	--spacing-md: 12px;
+	--spacing-lg: 16px;
+	--spacing-xl: 20px;
+	--spacing-2xl: 24px;
+	--spacing-3xl: 28px;
+	--spacing-4xl: 32px;
+	--spacing-5xl: 40px;
+	--spacing-6xl: 48px;
+	--spacing-7xl: 56px;
+	--spacing-8xl: 80px;
+	--spacing-9xl: 128px;
 
-	--shadow-xs:0px 1px 2px 0px #1018280A;
-	--shadow-sm:0px 2px 6px 0px #1018280F;
-	--shadow-md:0px 6px 15px -2px #10182814;
-	--shadow-lg:0px 8px 24px -3px #1018280D;
-	--shadow-xl:0px 20px 40px -8px #1018280D;
-	--shadow-2xl:0px 25px 60px -15px #1018281F;
+	--shadow-xs: 0px 1px 2px 0px #1018280a;
+	--shadow-sm: 0px 2px 6px 0px #1018280f;
+	--shadow-md: 0px 6px 15px -2px #10182814;
+	--shadow-lg: 0px 8px 24px -3px #1018280d;
+	--shadow-xl: 0px 20px 40px -8px #1018280d;
+	--shadow-2xl: 0px 25px 60px -15px #1018281f;
 
 	font-family: var(--font-family-body);
 	color: var(--color-text-primary);
@@ -317,142 +302,142 @@
 	--font-family-title: 'SourceCodePro', monospace;
 
 	/* Brand colors */
-	--color-brand-aquamarine: #07B0B1;
-	--color-brand-midnight:#3E787F;
+	--color-brand-aquamarine: #07b0b1;
+	--color-brand-midnight: #3e787f;
 	--color-brand-onyx: #102233;
-	--color-brand-alice: #F9FAFB;
+	--color-brand-alice: #f9fafb;
 	/* Basic colors */
-	--color-emphasis-white-medium:#FFFFFFBD;
-	--color-emphasis-white-high:#FFFFFF;
-	--color-emphasis-white-disabled:#FFFFFF61;
-	--color-emphasis-black-medium:#00000099;
-	--color-emphasis-black-high:#000000DE;
-	--color-emphasis-black-disabled:#00000061;
-	--color-outline-primary:#0000001F;
-	--color-outline-invert:#FFFFFF61;
+	--color-emphasis-white-medium: #ffffffbd;
+	--color-emphasis-white-high: #ffffff;
+	--color-emphasis-white-disabled: #ffffff61;
+	--color-emphasis-black-medium: #00000099;
+	--color-emphasis-black-high: #000000de;
+	--color-emphasis-black-disabled: #00000061;
+	--color-outline-primary: #0000001f;
+	--color-outline-invert: #ffffff61;
 
-	--color-states-neutral-050:#F0FDF4;
-	--color-states-neutral-100:#F3F4F6;
-	--color-states-neutral-200:#E5E7EB;
-	--color-states-neutral-300:#D1D5D8;
-	--color-states-neutral-400:#9CA3AF;
-	--color-states-neutral-500:#6B7280;
-	--color-states-neutral-600:#4B5563;
-	--color-states-neutral-700:#374151;
-	--color-states-neutral-800:#0B1B33;
-	--color-states-neutral-900:#111827;
+	--color-states-neutral-050: #f0fdf4;
+	--color-states-neutral-100: #f3f4f6;
+	--color-states-neutral-200: #e5e7eb;
+	--color-states-neutral-300: #d1d5d8;
+	--color-states-neutral-400: #9ca3af;
+	--color-states-neutral-500: #6b7280;
+	--color-states-neutral-600: #4b5563;
+	--color-states-neutral-700: #374151;
+	--color-states-neutral-800: #0b1b33;
+	--color-states-neutral-900: #111827;
 
-	--color-states-info-050:#E2F1FF;
-	--color-states-info-100:#B9DCFE;
-	--color-states-info-200:#8BC7FE;
-	--color-states-info-300:#5AB0FD;
-	--color-states-info-400:#339FFD;
-	--color-states-info-500:#098FFB;
-	--color-states-info-600:#1780EC;
-	--color-states-info-700:#1D6ED8;
-	--color-states-info-800:#205DC6;
-	--color-states-info-900:#223DA6;
+	--color-states-info-050: #e2f1ff;
+	--color-states-info-100: #b9dcfe;
+	--color-states-info-200: #8bc7fe;
+	--color-states-info-300: #5ab0fd;
+	--color-states-info-400: #339ffd;
+	--color-states-info-500: #098ffb;
+	--color-states-info-600: #1780ec;
+	--color-states-info-700: #1d6ed8;
+	--color-states-info-800: #205dc6;
+	--color-states-info-900: #223da6;
 
-	--color-states-success-050:#F0FDF4;
-	--color-states-success-100:#DCFCE7;
-	--color-states-success-200:#BBF7D0;
-	--color-states-success-300:#86EFAC;
-	--color-states-success-400:#4ADE80;
-	--color-states-success-500:#22C55E;
-	--color-states-success-600:#16A34A;
-	--color-states-success-700:#15803D;
-	--color-states-success-800:#166534;
-	--color-states-success-900:#14532D;
+	--color-states-success-050: #f0fdf4;
+	--color-states-success-100: #dcfce7;
+	--color-states-success-200: #bbf7d0;
+	--color-states-success-300: #86efac;
+	--color-states-success-400: #4ade80;
+	--color-states-success-500: #22c55e;
+	--color-states-success-600: #16a34a;
+	--color-states-success-700: #15803d;
+	--color-states-success-800: #166534;
+	--color-states-success-900: #14532d;
 
-	--color-states-warning-050:#FFFBEB;
-	--color-states-warning-100:#FEF37C;
-	--color-states-warning-200:#FDE68A;
-	--color-states-warning-300:#FCD34D;
-	--color-states-warning-400:#FBBF24;
-	--color-states-warning-500:#F59E0B;
-	--color-states-warning-600:#D97706;
-	--color-states-warning-700:#B45309;
-	--color-states-warning-800:#92400E;
-	--color-states-warning-900:#78350F;
+	--color-states-warning-050: #fffbeb;
+	--color-states-warning-100: #fef37c;
+	--color-states-warning-200: #fde68a;
+	--color-states-warning-300: #fcd34d;
+	--color-states-warning-400: #fbbf24;
+	--color-states-warning-500: #f59e0b;
+	--color-states-warning-600: #d97706;
+	--color-states-warning-700: #b45309;
+	--color-states-warning-800: #92400e;
+	--color-states-warning-900: #78350f;
 
-	--color-states-error-050:#FEF2F2;
-	--color-states-error-100:#FEE2E2;
-	--color-states-error-200:#FECACA;
-	--color-states-error-300:#F87171;
-	--color-states-error-400:#EF4444;
-	--color-states-error-500:#EF4444;
-	--color-states-error-600:#DC2626;
-	--color-states-error-700:#B91C1C;
-	--color-states-error-800:#991B1B;
-	--color-states-error-900:#7F1D1D;
+	--color-states-error-050: #fef2f2;
+	--color-states-error-100: #fee2e2;
+	--color-states-error-200: #fecaca;
+	--color-states-error-300: #f87171;
+	--color-states-error-400: #ef4444;
+	--color-states-error-500: #ef4444;
+	--color-states-error-600: #dc2626;
+	--color-states-error-700: #b91c1c;
+	--color-states-error-800: #991b1b;
+	--color-states-error-900: #7f1d1d;
 
 	/* UI colors */
-	--color-surface-primary:var(--color-brand-onyx);
-	--color-surface-primary-invert:var(--color-emphasis-white-high);
-	--color-surface-brand:var(--color-brand-aquamarine);
-	--color-surface-secondary:var(--color-states-neutral-900);
-	--color-surface-contrast:var(--color-states-neutral-700);
+	--color-surface-primary: var(--color-brand-onyx);
+	--color-surface-primary-invert: var(--color-emphasis-white-high);
+	--color-surface-brand: var(--color-brand-aquamarine);
+	--color-surface-secondary: var(--color-states-neutral-900);
+	--color-surface-contrast: var(--color-states-neutral-700);
 
-	--color-text-brand:var(--color-brand-aquamarine);
-	--color-text-primary:var(--color-emphasis-white-high);
-	--color-text-secondary:var(--color-emphasis-white-medium);
-	--color-text-disabled:var(--color-emphasis-white-disabled);
-	--color-text-primary-invert:var(--color-brand-onyx);
-	--color-text-secondary-invert:var(--color-emphasis-black-medium);
-	--color-text-disabled-invert:var(--color-emphasis-black-disabled);
+	--color-text-brand: var(--color-brand-aquamarine);
+	--color-text-primary: var(--color-emphasis-white-high);
+	--color-text-secondary: var(--color-emphasis-white-medium);
+	--color-text-disabled: var(--color-emphasis-white-disabled);
+	--color-text-primary-invert: var(--color-brand-onyx);
+	--color-text-secondary-invert: var(--color-emphasis-black-medium);
+	--color-text-disabled-invert: var(--color-emphasis-black-disabled);
 
-	--color-border-brand:var(--color-brand-aquamarine);
-	--color-border-primary:var(--color-outline-invert);
-	--color-border-primary-invert:var(--color-outline-primary);
-	--color-border-error:var(--color-states-error-500);
-	
-	--color-icon-primary:var(--color-emphasis-white-medium);
-	--color-icon-disabled:var(--color-emphasis-white-disabled);
-	--color-icon-primary-invert:var(--color-emphasis-black-medium);
-	--color-icon-primary-invert-disabled:var(--color-emphasis-black-disabled);
-	--color-icon-brand:var(--color-brand-aquamarine);
-	--color-icon-neutral:var(--color-states-neutral-050);
+	--color-border-brand: var(--color-brand-aquamarine);
+	--color-border-primary: var(--color-outline-invert);
+	--color-border-primary-invert: var(--color-outline-primary);
+	--color-border-error: var(--color-states-error-500);
 
-	--color-nav:var(--color-surface-primary);
-	--color-mask-primary:#0B1B33B2;
-	--color-mask-secondary:#0B1B3380;
+	--color-icon-primary: var(--color-emphasis-white-medium);
+	--color-icon-disabled: var(--color-emphasis-white-disabled);
+	--color-icon-primary-invert: var(--color-emphasis-black-medium);
+	--color-icon-primary-invert-disabled: var(--color-emphasis-black-disabled);
+	--color-icon-brand: var(--color-brand-aquamarine);
+	--color-icon-neutral: var(--color-states-neutral-050);
+
+	--color-nav: var(--color-surface-primary);
+	--color-mask-primary: #0b1b33b2;
+	--color-mask-secondary: #0b1b3380;
 
 	/* Utilities */
-	--font-weight-extralight:200;
-	--font-weight-light:300;
-	--font-weight-regular:400;
-	--font-weight-medium:500;
-	--font-weight-semibold:600;
-	--font-weight-bold:700;
-	--font-weight-extrabold:800;
-	--font-weight-black:900;
+	--font-weight-extralight: 200;
+	--font-weight-light: 300;
+	--font-weight-regular: 400;
+	--font-weight-medium: 500;
+	--font-weight-semibold: 600;
+	--font-weight-bold: 700;
+	--font-weight-extrabold: 800;
+	--font-weight-black: 900;
 
-	--font-size-xs:12px;
-	--font-size-sm:14px;
-	--font-size-md:16px;
-	--font-size-lg:18px;
-	--font-size-xl:20px;
-	--font-size-2xl:24px;
-	--font-size-3xl:28px;
-	--font-size-4xl:32px;
-	--font-size-5xl:36px;
-	--font-size-6xl:10px;
-	--font-size-7xl:44px;
-	--font-size-8xl:52px;
+	--font-size-xs: 12px;
+	--font-size-sm: 14px;
+	--font-size-md: 16px;
+	--font-size-lg: 18px;
+	--font-size-xl: 20px;
+	--font-size-2xl: 24px;
+	--font-size-3xl: 28px;
+	--font-size-4xl: 32px;
+	--font-size-5xl: 36px;
+	--font-size-6xl: 10px;
+	--font-size-7xl: 44px;
+	--font-size-8xl: 52px;
 
-	--font-leading-xs:16px;
-	--font-leading-sm:18px;
-	--font-leading-md:20px;
-	--font-leading-lg:24px;
-	--font-leading-xl:28px;
-	--font-leading-2xl:32px;
-	--font-leading-3xl:36px;
-	--font-leading-4xl:40px;
-	--font-leading-5xl:44px;
-	--font-leading-6xl:48px;
-	--font-leading-7xl:56px;
+	--font-leading-xs: 16px;
+	--font-leading-sm: 18px;
+	--font-leading-md: 20px;
+	--font-leading-lg: 24px;
+	--font-leading-xl: 28px;
+	--font-leading-2xl: 32px;
+	--font-leading-3xl: 36px;
+	--font-leading-4xl: 40px;
+	--font-leading-5xl: 44px;
+	--font-leading-6xl: 48px;
+	--font-leading-7xl: 56px;
 
-	--letter-spacing-xs:-0.25px;
+	--letter-spacing-xs: -0.25px;
 	--letter-spacing-sm: 0px;
 	--letter-spacing-md: 0.1px;
 	--letter-spacing-lg: 0.15px;
@@ -460,28 +445,28 @@
 	--letter-spacing-2xl: 0.5;
 	--letter-spacing-3xl: 4px;
 
-	--radius-rounded:8px;
+	--radius-rounded: 8px;
 
-	--spacing-xs:4px;
-	--spacing-sm:8px;
-	--spacing-md:12px;
-	--spacing-lg:16px;
-	--spacing-xl:20px;
-	--spacing-2xl:24px;
-	--spacing-3xl:28px;
-	--spacing-4xl:32px;
-	--spacing-5xl:40px;
-	--spacing-6xl:48px;
-	--spacing-7xl:56px;
-	--spacing-8xl:80px;
-	--spacing-9xl:128px;
+	--spacing-xs: 4px;
+	--spacing-sm: 8px;
+	--spacing-md: 12px;
+	--spacing-lg: 16px;
+	--spacing-xl: 20px;
+	--spacing-2xl: 24px;
+	--spacing-3xl: 28px;
+	--spacing-4xl: 32px;
+	--spacing-5xl: 40px;
+	--spacing-6xl: 48px;
+	--spacing-7xl: 56px;
+	--spacing-8xl: 80px;
+	--spacing-9xl: 128px;
 
-	--shadow-xs:0px 1px 2px 0px #1018280A;
-	--shadow-sm:0px 2px 6px 0px #1018280F;
-	--shadow-md:0px 6px 15px -2px #10182814;
-	--shadow-lg:0px 8px 24px -3px #1018280D;
-	--shadow-xl:0px 20px 40px -8px #1018280D;
-	--shadow-2xl:0px 25px 60px -15px #1018281F;
+	--shadow-xs: 0px 1px 2px 0px #1018280a;
+	--shadow-sm: 0px 2px 6px 0px #1018280f;
+	--shadow-md: 0px 6px 15px -2px #10182814;
+	--shadow-lg: 0px 8px 24px -3px #1018280d;
+	--shadow-xl: 0px 20px 40px -8px #1018280d;
+	--shadow-2xl: 0px 25px 60px -15px #1018281f;
 
 	font-family: var(--font-family-body);
 	color: var(--color-text-primary);
@@ -491,42 +476,42 @@ html {
 }
 @layer utilities {
 	/* Textos color */
-	.text-color-brand{
+	.text-color-brand {
 		color: var(--color-text-brand);
 	}
-	.text-color-disabled{
+	.text-color-disabled {
 		color: var(--color-text-disabled);
 	}
-	.text-color-disabled-invert{
+	.text-color-disabled-invert {
 		color: var(--color-text-disabled-invert);
 	}
-	.text-color-primary{
+	.text-color-primary {
 		color: var(--color-text-primary);
 	}
-	.text-color-primary-invert{
+	.text-color-primary-invert {
 		color: var(--color-text-primary-invert);
 	}
-	.text-color-secondary{
+	.text-color-secondary {
 		color: var(--color-text-secondary);
 	}
-	.text-color-secondary-invert{
+	.text-color-secondary-invert {
 		color: var(--color-text-secondary-invert);
 	}
 	/* Bordes color */
-	.border-color-brand{
+	.border-color-brand {
 		border-color: var(--color-border-brand);
 	}
-	.border-color-primary{
+	.border-color-primary {
 		border-color: var(--color-border-primary);
 	}
-	.border-color-primary-invert{
+	.border-color-primary-invert {
 		border-color: var(--color-border-primary-invert);
 	}
-	.border-color-error{
+	.border-color-error {
 		border-color: var(--color-border-error);
 	}
 	/* Textos display */
-	.display-large-bold{
+	.display-large-bold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-bold);
 		font-size: var(--font-size-8xl);
@@ -534,9 +519,9 @@ html {
 		letter-spacing: var(--letter-spacing-xs);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-large-semibold{
+	.display-large-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-8xl);
@@ -544,9 +529,9 @@ html {
 		letter-spacing: var(--letter-spacing-xs);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-large-medium{
+	.display-large-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-8xl);
@@ -554,9 +539,9 @@ html {
 		letter-spacing: var(--letter-spacing-xs);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-large-regular{
+	.display-large-regular {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-8xl);
@@ -564,9 +549,9 @@ html {
 		letter-spacing: var(--letter-spacing-xs);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-medium-extrabold{
+	.display-medium-extrabold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-extrabold);
 		font-size: var(--font-size-7xl);
@@ -574,9 +559,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-medium-bold{
+	.display-medium-bold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-bold);
 		font-size: var(--font-size-7xl);
@@ -584,9 +569,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-medium-semibold{
+	.display-medium-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-7xl);
@@ -594,9 +579,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-medium-medium{
+	.display-medium-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-7xl);
@@ -604,9 +589,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-small-extrabold{
+	.display-small-extrabold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-extrabold);
 		font-size: var(--font-size-5xl);
@@ -614,9 +599,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-small-bold{
+	.display-small-bold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-bold);
 		font-size: var(--font-size-5xl);
@@ -624,9 +609,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-small-semibold{
+	.display-small-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-5xl);
@@ -634,9 +619,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.display-small-medium{
+	.display-small-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-5xl);
@@ -644,12 +629,12 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	
+
 	/* Textos headlines */
-	
-	.headline-large-bold{
+
+	.headline-large-bold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-bold);
 		font-size: var(--font-size-3xl);
@@ -657,9 +642,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-large-semibold{
+	.headline-large-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-3xl);
@@ -667,9 +652,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-large-medium{
+	.headline-large-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-3xl);
@@ -677,9 +662,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-large-regular{
+	.headline-large-regular {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-3xl);
@@ -687,9 +672,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-medium-bold{
+	.headline-medium-bold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-bold);
 		font-size: var(--font-size-2xl);
@@ -697,9 +682,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-medium-semibold{
+	.headline-medium-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-2xl);
@@ -707,9 +692,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-medium-medium{
+	.headline-medium-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-2xl);
@@ -717,9 +702,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-medium-regular{
+	.headline-medium-regular {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-2xl);
@@ -727,9 +712,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-small-semibold{
+	.headline-small-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-xl);
@@ -737,9 +722,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-small-medium{
+	.headline-small-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-xl);
@@ -747,9 +732,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.headline-small-regular{
+	.headline-small-regular {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-xl);
@@ -757,12 +742,12 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	
+
 	/* Textos title */
-	
-	.title-large-semibold{
+
+	.title-large-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-lg);
@@ -770,9 +755,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-large-medium{
+	.title-large-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-lg);
@@ -780,9 +765,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-large-regular{
+	.title-large-regular {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-lg);
@@ -790,9 +775,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-large-semibold{
+	.title-large-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-lg);
@@ -800,9 +785,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-large-medium{
+	.title-large-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-lg);
@@ -810,9 +795,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-large-regular{
+	.title-large-regular {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-lg);
@@ -820,9 +805,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-medium-semibold{
+	.title-medium-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-md);
@@ -830,9 +815,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-medium-medium{
+	.title-medium-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-md);
@@ -840,9 +825,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-medium-regular{
+	.title-medium-regular {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-md);
@@ -850,9 +835,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-small-semibold{
+	.title-small-semibold {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-sm);
@@ -860,9 +845,9 @@ html {
 		letter-spacing: var(--letter-spacing-md);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-small-medium{
+	.title-small-medium {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-sm);
@@ -870,9 +855,9 @@ html {
 		letter-spacing: var(--letter-spacing-md);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.title-small-regular{
+	.title-small-regular {
 		font-family: var(--font-family-title);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-sm);
@@ -880,12 +865,12 @@ html {
 		letter-spacing: var(--letter-spacing-md);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	
+
 	/* Texto body */
-	
-	.body-large-semibold{
+
+	.body-large-semibold {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-lg);
@@ -893,9 +878,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-large-medium{
+	.body-large-medium {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-lg);
@@ -903,9 +888,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-large-regular{
+	.body-large-regular {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-lg);
@@ -913,9 +898,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-large-special-underline{
+	.body-large-special-underline {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-lg);
@@ -923,9 +908,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: underline;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-large-special-strikethrough{
+	.body-large-special-strikethrough {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-lg);
@@ -933,9 +918,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: line-through;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-large-special-italic{
+	.body-large-special-italic {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-lg);
@@ -945,7 +930,7 @@ html {
 		text-transform: none;
 		font-style: italic;
 	}
-	.body-medium-semibold{
+	.body-medium-semibold {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-md);
@@ -953,9 +938,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-medium-medium{
+	.body-medium-medium {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-md);
@@ -963,9 +948,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-medium-regular{
+	.body-medium-regular {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-md);
@@ -973,9 +958,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-medium-special-underline{
+	.body-medium-special-underline {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-md);
@@ -983,9 +968,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: underline;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-medium-special-strikethrough{
+	.body-medium-special-strikethrough {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-md);
@@ -993,9 +978,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: line-through;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-medium-special-italic{
+	.body-medium-special-italic {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-md);
@@ -1005,7 +990,7 @@ html {
 		text-transform: none;
 		font-style: italic;
 	}
-	.body-small-semibold{
+	.body-small-semibold {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-sm);
@@ -1013,9 +998,9 @@ html {
 		letter-spacing: var(--letter-spacing-xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-small-medium{
+	.body-small-medium {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-sm);
@@ -1023,9 +1008,9 @@ html {
 		letter-spacing: var(--letter-spacing-xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-small-regular{
+	.body-small-regular {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-sm);
@@ -1033,9 +1018,9 @@ html {
 		letter-spacing: var(--letter-spacing-xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-small-special-underline{
+	.body-small-special-underline {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-sm);
@@ -1043,9 +1028,9 @@ html {
 		letter-spacing: var(--letter-spacing-xl);
 		text-decoration: underline;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-small-special-strikethrough{
+	.body-small-special-strikethrough {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-sm);
@@ -1053,9 +1038,9 @@ html {
 		letter-spacing: var(--letter-spacing-xl);
 		text-decoration: line-through;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-small-special-italic{
+	.body-small-special-italic {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-sm);
@@ -1065,7 +1050,7 @@ html {
 		text-transform: none;
 		font-style: italic;
 	}
-	.body-xsmall-semibold{
+	.body-xsmall-semibold {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-xs);
@@ -1073,9 +1058,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-xsmall-medium{
+	.body-xsmall-medium {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-xs);
@@ -1083,9 +1068,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-xsmall-regular{
+	.body-xsmall-regular {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-xs);
@@ -1093,9 +1078,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-xsmall-special-underline{
+	.body-xsmall-special-underline {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-xs);
@@ -1103,9 +1088,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: underline;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-xsmall-special-strikethrough{
+	.body-xsmall-special-strikethrough {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-xs);
@@ -1113,9 +1098,9 @@ html {
 		letter-spacing: var(--letter-spacing-sm);
 		text-decoration: line-through;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.body-xsmall-special-italic{
+	.body-xsmall-special-italic {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-xs);
@@ -1125,7 +1110,7 @@ html {
 		text-transform: none;
 		font-style: italic;
 	}
-	.body-overline-medium{
+	.body-overline-medium {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-sm);
@@ -1135,7 +1120,7 @@ html {
 		text-transform: uppercase;
 		font-style: none;
 	}
-	.body-overline-small{
+	.body-overline-small {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-xs);
@@ -1145,10 +1130,10 @@ html {
 		text-transform: uppercase;
 		font-style: none;
 	}
-	
+
 	/* Texto label */
-	
-	.label-large-semibold{
+
+	.label-large-semibold {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-md);
@@ -1156,9 +1141,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-large-medium{
+	.label-large-medium {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-md);
@@ -1166,9 +1151,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-large-regular{
+	.label-large-regular {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-md);
@@ -1176,9 +1161,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-large-special-underline{
+	.label-large-special-underline {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-md);
@@ -1186,9 +1171,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: underline;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-large-special-strikethrough{
+	.label-large-special-strikethrough {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-md);
@@ -1196,9 +1181,9 @@ html {
 		letter-spacing: var(--letter-spacing-lg);
 		text-decoration: line-through;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-large-special-italic{
+	.label-large-special-italic {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-md);
@@ -1208,7 +1193,7 @@ html {
 		text-transform: none;
 		font-style: italic;
 	}
-	.label-medium-semibold{
+	.label-medium-semibold {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-sm);
@@ -1216,9 +1201,9 @@ html {
 		letter-spacing: var(--letter-spacing-md);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-medium-medium{
+	.label-medium-medium {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-sm);
@@ -1226,9 +1211,9 @@ html {
 		letter-spacing: var(--letter-spacing-md);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-medium-regular{
+	.label-medium-regular {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-sm);
@@ -1236,9 +1221,9 @@ html {
 		letter-spacing: var(--letter-spacing-md);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-medium-special-underline{
+	.label-medium-special-underline {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-sm);
@@ -1246,9 +1231,9 @@ html {
 		letter-spacing: var(--letter-spacing-md);
 		text-decoration: underline;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-medium-special-strikethrough{
+	.label-medium-special-strikethrough {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-sm);
@@ -1256,9 +1241,9 @@ html {
 		letter-spacing: var(--letter-spacing-md);
 		text-decoration: line-through;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-medium-special-italic{
+	.label-medium-special-italic {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-sm);
@@ -1268,7 +1253,7 @@ html {
 		text-transform: none;
 		font-style: italic;
 	}
-	.label-small-semibold{
+	.label-small-semibold {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-xs);
@@ -1276,9 +1261,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-small-medium{
+	.label-small-medium {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-xs);
@@ -1286,9 +1271,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-small-regular{
+	.label-small-regular {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-xs);
@@ -1296,9 +1281,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: none;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-small-special-underline{
+	.label-small-special-underline {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-semibold);
 		font-size: var(--font-size-xs);
@@ -1306,9 +1291,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: underline;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-small-special-strikethrough{
+	.label-small-special-strikethrough {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-medium);
 		font-size: var(--font-size-xs);
@@ -1316,9 +1301,9 @@ html {
 		letter-spacing: var(--letter-spacing-2xl);
 		text-decoration: line-through;
 		text-transform: none;
-		font-style:normal;
+		font-style: normal;
 	}
-	.label-small-special-italic{
+	.label-small-special-italic {
 		font-family: var(--font-family-body);
 		font-weight: var(--font-weight-regular);
 		font-size: var(--font-size-xs);
@@ -1329,32 +1314,33 @@ html {
 		font-style: italic;
 	}
 	/* Shadows */
-	
-	.shadow-xs{
+
+	.shadow-xs {
 		box-shadow: var(--shadow-xs), var(--shadow-xs);
 	}
-	.shadow-sm{
+	.shadow-sm {
 		box-shadow: var(--shadow-sm), var(--shadow-sm);
 	}
-	.shadow-md{
+	.shadow-md {
 		box-shadow: var(--shadow-md), var(--shadow-md);
 	}
-	.shadow-lg{
+	.shadow-lg {
 		box-shadow: var(--shadow-lg), var(--shadow-lg);
 	}
-	.shadow-xl{
+	.shadow-xl {
 		box-shadow: var(--shadow-xl), var(--shadow-xl);
 	}
-	.shadow-2xl{
+	.shadow-2xl {
 		box-shadow: var(--shadow-2xl), var(--shadow-2xl);
 	}
 	/* Radius */
-	.radius-rounded{
+	.radius-rounded {
 		border-radius: var(--radius-rounded);
 	}
 	/* Button color */
-	
-	button, .button{
+
+	button,
+	.button {
 		display: flex;
 		flex-direction: row;
 		justify-content: center;
@@ -1362,65 +1348,66 @@ html {
 		border-radius: var(--radius-rounded);
 		font-weight: var(--font-weight-medium);
 	}
-	
-	.button-active{
+
+	.button-active {
 		background-color: var(--color-surface-brand);
 		color: var(--color-text-primary-invert);
 		fill: var(--color-icon-primary-invert);
 		border: 1px solid var(--color-border-brand);
 	}
-	.button-outline{
+	.button-outline {
 		background-color: transparent;
 		color: var(--color-text-brand);
 		fill: var(--color-icon-brand);
 		border: 1px solid var(--color-border-primary);
-	
 	}
-	.button-text{
+	.button-text {
 		background-color: transparent;
 		color: var(--color-text-brand);
 		fill: var(--color-icon-brand);
 		border: 1px solid transparent;
 	}
-	
+
 	/* Button size */
-	
-	.button-large{
+
+	.button-large {
 		padding: var(--spacing-lg);
 		font-size: var(--font-size-md);
 		line-height: var(--font-leading-sm);
 	}
-	.button-medium{
+	.button-medium {
 		padding: var(--spacing-md);
 		font-size: var(--font-size-sm);
 		line-height: var(--font-leading-md);
 	}
-	.button-small{
+	.button-small {
 		padding: var(--spacing-sm);
 		font-size: var(--font-size-sm);
 		line-height: var(--font-leading-md);
 	}
-	.button-large > span, .button-medium > span, .button-small > span{
+	.button-large > span,
+	.button-medium > span,
+	.button-small > span {
 		padding-right: var(--spacing-sm);
 		padding-left: var(--spacing-sm);
 	}
-	.header-normal{
+	.header-normal {
 		background-color: var(--color-nav);
 	}
-	.dropdown{
+	.dropdown {
 		position: absolute;
-		top: calc(100% + 16px); 
-		right:0px;
+		top: calc(100% + 16px);
+		right: 0px;
 		width: max-content;
 		background-color: var(--color-surface-contrast);
-		display: flex; 
-		flex-direction: column; 
+		display: flex;
+		flex-direction: column;
 		padding: var(--spacing-sm);
 		gap: var(--spacing-xs);
 		border-radius: var(--radius-rounded);
-		box-shadow: var(--shadow-md) , var(--shadow-md);
+		box-shadow: var(--shadow-md), var(--shadow-md);
 	}
-	.menu-mobile{
+	.menu-mobile {
 		display: flex;
 		flex-direction: column;
 		justify-content: flex-start;
@@ -1436,30 +1423,29 @@ html {
 		transform: translateY(0);
 		transition: transform 750ms ease;
 		z-index: 99;
-
 	}
-	.menu-mobile > *{
+	.menu-mobile > * {
 		padding: 16px;
 		text-align: center;
 		display: flex;
 		justify-content: center;
 		align-items: center;
-		&:hover{
+		&:hover {
 			background-color: var(--color-surface-brand);
 		}
 	}
-	.menu-mobile-hidden>*{
+	.menu-mobile-hidden > * {
 		padding: 0px;
 		text-align: center;
 		display: flex;
 		justify-content: center;
 		align-items: center;
 		height: 0px;
-		&:hover{
+		&:hover {
 			background-color: var(--color-surface-brand);
 		}
 	}
-	.menu-mobile-hidden{
+	.menu-mobile-hidden {
 		display: flex;
 		flex-direction: column;
 		justify-content: flex-start;
@@ -1476,19 +1462,19 @@ html {
 		transition: transform 750ms ease;
 		z-index: 99;
 	}
-	.shape-color{
-		background: linear-gradient(147.03deg, #60B4BF 19.67%, #00AAC0 164.93%);
+	.shape-color {
+		background: linear-gradient(147.03deg, #60b4bf 19.67%, #00aac0 164.93%);
 		border-radius: 24px 0px 0px 0px;
 	}
-  }
-header{
+}
+header {
 	background-color: transparent;
 }
-footer{
+footer {
 	background-color: var(--color-surface-primary);
 }
 
-*{
+* {
 	transition: color 500ms ease-in-out;
 	transition: background 500ms ease-in-out;
 	box-sizing: border-box;
@@ -1503,7 +1489,6 @@ body {
 	background-color: var(--color-surface-primary);
 	background-size: 100vw 100vh;
 }
-
 
 h1,
 h2,

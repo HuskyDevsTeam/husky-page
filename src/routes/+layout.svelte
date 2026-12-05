@@ -5,67 +5,62 @@
 	import '../app.css';
 	import { setContext } from 'svelte';
 	import { writable } from 'svelte/store';
-	import { languagesEnum, themesEnum } from '$lib/utils/types';
+	import { page } from '$app/stores';
+	import { themesEnum } from '$lib/utils/types';
+	import { getLangFromPath } from '$lib/utils/i18n';
+	import { dict } from '$lib/utils/dict';
 	import { browser } from '$app/environment';
 
-    let darkMode = true;
-	let initialLanguage = languagesEnum.ENGLISH
+	let darkMode = true;
 	if (browser) {
-        if (
-            localStorage.theme === 'dark' ||
-            (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
-        ) {
-            document.documentElement.classList.add('dark');
-            darkMode = true;
-        } else {
-            document.documentElement.classList.remove('dark');
-            darkMode = false;
-        }
-    }
-	if (browser) {
-        if (
-            localStorage.language === 'ES' ||
-            (!('language' in localStorage) && navigator.languages.some(el => el.startsWith('es-')))
-        ) {
-            initialLanguage = languagesEnum.SPANISH;
-        } else {
-            initialLanguage = languagesEnum.ENGLISH;
-        }
-    }
-	
-	/**
-	 * @typedef {Object} DataContext
-	 * @property {import("$lib/utils/types").languagesEnum} lang - El nombre del usuario.
-	 * @property {import("$lib/utils/types").themesEnum} theme - La edad del usuario.
-	 */
+		if (
+			localStorage.theme === 'dark' ||
+			(!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
+		) {
+			document.documentElement.classList.add('dark');
+			darkMode = true;
+		} else {
+			document.documentElement.classList.remove('dark');
+			darkMode = false;
+		}
+	}
 
-	/** @type {DataContext} */
-	export let data;
-
-	// Create a store and update it when necessary...
-	/** @type {import("svelte/store").Writable<import("$lib/utils/types").languagesEnum>} */
-	const lang = writable(initialLanguage);
+	/** @type {import("svelte/store").Writable<"es"|"en">} */
+	const lang = writable(getLangFromPath($page.url.pathname));
 
 	/** @type {import("svelte/store").Writable<import("$lib/utils/types").themesEnum>} */
 	const theme = writable(darkMode ? themesEnum.DARK : themesEnum.LIGHT);
 
-	// ...and add it to the context for child components to access
-	setContext('ui_context', {lang, theme});
+	$: activeLang = getLangFromPath($page.url.pathname);
+	$: {
+		lang.set(activeLang);
+		if (browser) {
+			document.documentElement.lang = activeLang;
+		}
+	}
+	$: glosary = dict[activeLang];
+
+	setContext('ui_context', { lang, theme });
 </script>
 
 <div class="app bg-[var(--color-surface-secondary)]">
+	<a
+		href="#main-content"
+		class="visually-hidden focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded focus:bg-[var(--color-surface-brand)] focus:text-[var(--color-text-primary-invert)]"
+	>
+		{glosary.layout.skip_to_content}
+	</a>
 	<SnowEffect />
 	<Header />
 
-	<main>
+	<main id="main-content" tabindex="-1">
 		<slot />
 	</main>
 
-	<Footer/>
+	<Footer />
 </div>
 
 <style>
-
 	main {
 		margin: 0 auto;
 		box-sizing: border-box;

@@ -1,73 +1,104 @@
 <script>
+	import { page } from '$app/stores';
 	import { dict } from '$lib/utils/dict';
-  	import { getContext } from 'svelte';
+	import { getAlternatePaths } from '$lib/utils/i18n';
+	import { getContext } from 'svelte';
 	import { ChevronDown, ChevronUp } from 'svelte-ionicons';
-	import FLAG_EN from '$lib/images/flag_en.svg'
-	import FLAG_ES from '$lib/images/flag.svg'
-	
+	import FLAG_EN from '$lib/images/flag_en.svg';
+	import FLAG_ES from '$lib/images/flag.svg';
+
 	/**
 	 * @typedef {Object} LanguageList
-	 * @property {"es"|"en"} key - código de idioma.
-	 * @property {string} value - texto en el idioma especificado.
-	 * @property {string} flag - ruta de la imagen de la bandera.
+	 * @property {"es"|"en"} key - language code.
+	 * @property {string} value - display label.
+	 * @property {string} flag - flag asset path.
+	 * @property {string} href - localized path.
 	 */
 	/** @type {import('$lib/utils/types').DataContext} */
 	const { lang } = getContext('ui_context');
-	/** @type {LanguageList[]} */
-	const languageList = [
-		{
-			key:"en",
-			value:"English (US)",
-			flag: FLAG_EN
-		},
-		{
-			key:"es",
-			value:"Español (ESP)",
-			flag: FLAG_ES
-		},
-	]
 
-	let glosary = dict[$lang]
-	let open = false
-	let toggleOpen = ()=>{
-		open = !open
-	}
+	let open = false;
+	const toggleOpen = () => {
+		open = !open;
+	};
+	const closeMenu = () => {
+		open = false;
+	};
+
 	/**
-	 * @param {"es"|"en"} newLanguage - A new language code to change the language of the system
+	 * Persist user language selection.
+	 * @param {"es"|"en"} newLanguage
 	 */
-	const changeLanguage = (newLanguage) =>{
-		if($lang !== newLanguage){
-			$lang = newLanguage
+	const saveLanguage = (newLanguage) => {
+		localStorage.setItem('language', newLanguage === 'es' ? 'ES' : 'EN');
+		open = false;
+	};
+
+	$: glosary = dict[$lang];
+	$: alternates = getAlternatePaths($page.url.pathname);
+	/** @type {LanguageList[]} */
+	$: languageList = [
+		{
+			key: 'en',
+			value: 'English (US)',
+			flag: FLAG_EN,
+			href: alternates.en
+		},
+		{
+			key: 'es',
+			value: 'Español (ES)',
+			flag: FLAG_ES,
+			href: alternates.es
 		}
-		localStorage.setItem('language', newLanguage === "es" ? 'ES' : 'EN');
-	}
-	
+	];
 </script>
-<button class="flex md:flex-row flex-col gap-0.5 justify-center items-center cursor-pointer py-0.5 md:relative" on:click={toggleOpen}>
-	{#if $lang === "es"}
-		<img src={FLAG_ES} alt="FLAG_ES" class="w-[24px] h-[18px]">
-	{/if}
-	{#if $lang === "en"}
-		<img src={FLAG_EN} alt="FLAG_EN" class="w-[24px] h-[18px]">
-	{/if}
-	{#if open}
+
+<div class="relative flex flex-col items-center">
+	<button
+		type="button"
+		class="flex md:flex-row flex-col gap-1 justify-center items-center cursor-pointer py-1 px-1"
+		aria-expanded={open}
+		aria-haspopup="true"
+		aria-label={glosary.layout.select_language_label}
+		on:click={toggleOpen}
+	>
+		{#if $lang === 'es'}
+			<img src={FLAG_ES} alt="Español" width="24" height="18" class="w-[24px] h-[18px]" />
+		{:else}
+			<img src={FLAG_EN} alt="English" width="24" height="18" class="w-[24px] h-[18px]" />
+		{/if}
 		<div class="md:block hidden">
-			<ChevronUp color={'var(--color-icon-primary)'} size={20}/>
+			{#if open}
+				<ChevronUp color={'var(--color-icon-primary)'} size={20} />
+			{:else}
+				<ChevronDown color={'var(--color-icon-primary)'} size={20} />
+			{/if}
 		</div>
-		<div class="md:dropdown">
-			{#each languageList as languageItem}
-				<div class="py-4 px-2 flex flex-row gap-2" on:click={()=>{changeLanguage(languageItem.key)}}>
-					<img src={languageItem.flag} alt={languageItem.key}>
-					<span class="label-large-regular text-color-primary">{languageItem.value}</span>
-				</div>
-			{/each}
-		</div>
-	{:else}
-		<div class="md:block hidden">
-			<ChevronDown color={'var(--color-icon-primary)'} size={20}/>
-		</div>
-	{/if}
 	</button>
 
-<style>
-</style>
+	{#if open}
+		<div class="md:dropdown flex flex-col z-30" role="menu">
+			{#each languageList as languageItem}
+				<a
+					href={languageItem.href}
+					hreflang={languageItem.key}
+					role="menuitem"
+					class="py-3 px-3 flex flex-row items-center gap-2 hover:opacity-80 whitespace-nowrap"
+					on:click={() => {
+						saveLanguage(languageItem.key);
+						closeMenu();
+					}}
+				>
+					<img
+						src={languageItem.flag}
+						alt=""
+						width="24"
+						height="18"
+						class="w-[24px] h-[18px] shrink-0"
+					/>
+					<span class="label-large-regular text-color-primary">{languageItem.value}</span>
+				</a>
+			{/each}
+		</div>
+	{/if}
+</div>

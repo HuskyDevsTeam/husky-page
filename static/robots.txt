@@ -1,3 +1,5 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
-Disallow:
+Disallow: /bounces
+
+Sitemap: https://huskydevs.com/sitemap.xml
