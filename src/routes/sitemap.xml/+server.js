@@ -27,7 +27,8 @@ function fullUrl(path) {
 
 /** @type {import('./$types').RequestHandler} */
 export async function GET() {
-	const today = '2026-12-05';
+	// Fecha del build: el endpoint se prerenderiza en cada build.
+	const today = new Date().toISOString().slice(0, 10);
 	const entries = ROUTE_PAIRS.flatMap((pair) => {
 		const enHref = fullUrl(pair.en);
 		const esHref = fullUrl(pair.es);

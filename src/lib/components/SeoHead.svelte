@@ -18,8 +18,8 @@
 	$: canonicalUrl = `${SITE_URL}${alternates.current === '/' ? '/' : alternates.current}`;
 	$: enUrl = `${SITE_URL}${alternates.en === '/' ? '/' : alternates.en}`;
 	$: esUrl = `${SITE_URL}${alternates.es}`;
-	$: ogLocale = lang === 'es' ? 'es_ES' : 'en_US';
-	$: ogAlternateLocale = lang === 'es' ? 'en_US' : 'es_ES';
+	$: ogLocale = lang === 'es' ? 'es_VE' : 'en_US';
+	$: ogAlternateLocale = lang === 'es' ? 'en_US' : 'es_VE';
 
 	/**
 	 * Serialize JSON-LD scripts safely for svelte:head.

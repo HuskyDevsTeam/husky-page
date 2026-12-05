@@ -1,14 +1,14 @@
 import { SITE_URL } from './i18n';
 
 /**
- * Shared Organization / ProfessionalService schema for Husky Devs.
+ * Shared Organization schema for Husky Devs.
  * @param {'en' | 'es'} lang
  * @returns {Record<string, unknown>}
  */
 export function buildOrganizationSchema(lang) {
 	return {
 		'@context': 'https://schema.org',
-		'@type': 'ProfessionalService',
+		'@type': 'Organization',
 		name: 'Husky Devs',
 		url: lang === 'es' ? `${SITE_URL}/es` : SITE_URL,
 		logo: `${SITE_URL}/favicon.svg`,
@@ -19,7 +19,6 @@ export function buildOrganizationSchema(lang) {
 			lang === 'es'
 				? 'Agencia de desarrollo de software a medida, aplicaciones web, tiendas online, APIs y apps móviles para empresas.'
 				: 'Custom software development agency specializing in web applications, e-commerce platforms, APIs, and mobile apps.',
-		availableLanguage: ['Spanish', 'English'],
 		areaServed: ['Venezuela', 'Latin America', 'United States', 'Europe'],
 		sameAs: [
 			'https://www.facebook.com/huskydevteam',

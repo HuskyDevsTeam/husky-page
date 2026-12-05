@@ -2,6 +2,7 @@
 	import { page } from '$app/stores';
 	import { dict } from '$lib/utils/dict';
 	import { getAlternatePaths } from '$lib/utils/i18n';
+	import { saveLanguagePreference } from '$lib/utils/languagePreference';
 	import { getContext } from 'svelte';
 	import { ChevronDown, ChevronUp } from 'svelte-ionicons';
 	import FLAG_EN from '$lib/images/flag_en.svg';
@@ -30,7 +31,7 @@
 	 * @param {"es"|"en"} newLanguage
 	 */
 	const saveLanguage = (newLanguage) => {
-		localStorage.setItem('language', newLanguage === 'es' ? 'ES' : 'EN');
+		saveLanguagePreference(newLanguage);
 		open = false;
 	};
 

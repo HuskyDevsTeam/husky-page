@@ -2,6 +2,7 @@
 	import Header from './sections/Header.svelte';
 	import Footer from './sections/Footer.svelte';
 	import SnowEffect from '$lib/components/SnowEffect.svelte';
+	import LanguageSuggestion from '$lib/components/LanguageSuggestion.svelte';
 	import '../app.css';
 	import { setContext } from 'svelte';
 	import { writable } from 'svelte/store';
@@ -46,7 +47,7 @@
 <div class="app bg-[var(--color-surface-secondary)]">
 	<a
 		href="#main-content"
-		class="visually-hidden focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded focus:bg-[var(--color-surface-brand)] focus:text-[var(--color-text-primary-invert)]"
+		class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:px-4 focus:py-2 focus:rounded focus:bg-[var(--color-surface-brand)] focus:text-[var(--color-text-primary-invert)]"
 	>
 		{glosary.layout.skip_to_content}
 	</a>
@@ -58,6 +59,7 @@
 	</main>
 
 	<Footer />
+	<LanguageSuggestion />
 </div>
 
 <style>
