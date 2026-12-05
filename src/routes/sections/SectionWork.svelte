@@ -1,5 +1,6 @@
 <script>
 	import { dict } from '$lib/utils/dict';
+	import { getMarmoteoUrl } from '$lib/utils/marmoteo';
 	import { getContext } from 'svelte';
 	import work02 from '$lib/images/work_02.webp';
 	import work04 from '$lib/images/work_04.webp';
@@ -44,7 +45,9 @@
 			description: glosary.section_1.card_description_12,
 			image: work12,
 			live_demo: 'https://jojo-store.marmoteo.com/',
-			github_repo: ''
+			github_repo: '',
+			secondary_href: getMarmoteoUrl('jojostore_card'),
+			secondary_label: glosary.layout.nav_marmoteo
 		},
 		{
 			title: glosary.section_1.card_title_13,
@@ -147,15 +150,24 @@
 											{work.description}
 										</span>
 									</div>
-									<div class="flex flex-row items-center justify-center gap-4 w-full">
+									<div class="flex flex-row items-stretch justify-center gap-2.5 w-full">
 										{#if work.github_repo}
 											<a
 												href={work.github_repo}
 												target="_blank"
 												rel="noopener noreferrer"
-												class="button button-medium button-outline shrink grow"
+												class="button button-medium button-outline shrink grow whitespace-nowrap !px-2"
 											>
 												<span>{glosary.section_1.card_button_1}</span>
+											</a>
+										{:else if work.secondary_href}
+											<a
+												href={work.secondary_href}
+												target="_blank"
+												rel="noopener noreferrer"
+												class="button button-medium button-outline shrink grow whitespace-nowrap !px-2"
+											>
+												<span>{work.secondary_label}</span>
 											</a>
 										{/if}
 										{#if work.live_demo}
@@ -163,7 +175,7 @@
 												href={work.live_demo}
 												target="_blank"
 												rel="noopener noreferrer"
-												class="button button-medium button-active grow"
+												class="button button-medium button-active grow whitespace-nowrap !px-2"
 											>
 												<span>{glosary.section_1.card_button_2}</span>
 											</a>

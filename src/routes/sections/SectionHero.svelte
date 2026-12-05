@@ -39,15 +39,23 @@
 						{glosary.section_0.article_text}
 					</p>
 				</div>
-				<a
-					href={whatsappUrl}
-					target="_blank"
-					rel="noopener noreferrer"
-					class="button button-active button-large w-full md:max-w-[320px]"
-				>
-					<LogoWhatsapp color="var(--color-icon-primary-invert)" size={24} />
-					<span>{glosary.section_0.article_button}</span>
-				</a>
+				<div class="flex flex-col sm:flex-row gap-3 w-full">
+					<a
+						href={whatsappUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						class="button button-active button-large w-full sm:w-auto sm:min-w-[240px]"
+					>
+						<LogoWhatsapp color="var(--color-icon-primary-invert)" size={24} />
+						<span>{glosary.section_0.article_button}</span>
+					</a>
+					<a
+						href="#marmoteo"
+						class="button button-outline button-large w-full sm:w-auto sm:min-w-[220px] !bg-[var(--color-surface-primary)]"
+					>
+						<span>{glosary.section_0.marmoteo_button}</span>
+					</a>
+				</div>
 			</article>
 			<div class="relative pt-7 flex justify-end">
 				<picture

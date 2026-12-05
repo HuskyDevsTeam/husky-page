@@ -53,6 +53,27 @@ export function buildBreadcrumbSchema(items) {
 }
 
 /**
+ * Build FAQPage JSON-LD schema when questions are provided.
+ * @param {Array<{question: string, answer: string}>} faqs
+ * @returns {Record<string, unknown> | null}
+ */
+function buildFaqSchema(faqs) {
+	if (!faqs || faqs.length === 0) return null;
+	return {
+		'@context': 'https://schema.org',
+		'@type': 'FAQPage',
+		mainEntity: faqs.map((faq) => ({
+			'@type': 'Question',
+			name: faq.question,
+			acceptedAnswer: {
+				'@type': 'Answer',
+				text: faq.answer
+			}
+		}))
+	};
+}
+
+/**
  * Build Service + FAQPage JSON-LD schemas for a service landing page.
  * @param {Object} params
  * @param {'en' | 'es'} params.lang
@@ -87,19 +108,54 @@ export function buildServiceSchemas({ lang, serviceName, description, path, faqs
 		])
 	];
 
-	if (faqs && faqs.length > 0) {
-		schemas.push({
+	const faqSchema = buildFaqSchema(faqs);
+	if (faqSchema) {
+		schemas.push(faqSchema);
+	}
+
+	return schemas;
+}
+
+/**
+ * Build SoftwareApplication + BreadcrumbList + FAQPage schemas for Marmoteo landing page.
+ * @param {Object} params
+ * @param {'en' | 'es'} params.lang
+ * @param {string} params.name
+ * @param {string} params.description
+ * @param {string} params.path
+ * @param {Array<{question: string, answer: string}>} params.faqs
+ * @returns {Array<Record<string, unknown>>}
+ */
+export function buildMarmoteoSchemas({ lang, name, description, path, faqs }) {
+	const homePath = lang === 'es' ? '/es' : '/';
+	const homeLabel = lang === 'es' ? 'Inicio' : 'Home';
+
+	/** @type {Array<Record<string, unknown>>} */
+	const schemas = [
+		{
 			'@context': 'https://schema.org',
-			'@type': 'FAQPage',
-			mainEntity: faqs.map((faq) => ({
-				'@type': 'Question',
-				name: faq.question,
-				acceptedAnswer: {
-					'@type': 'Answer',
-					text: faq.answer
-				}
-			}))
-		});
+			'@type': 'SoftwareApplication',
+			name: 'Marmoteo',
+			applicationCategory: 'BusinessApplication',
+			operatingSystem: 'Web',
+			url: 'https://app.marmoteo.com',
+			mainEntityOfPage: `${SITE_URL}${path}`,
+			description,
+			creator: {
+				'@type': 'Organization',
+				name: 'Husky Devs',
+				url: SITE_URL
+			}
+		},
+		buildBreadcrumbSchema([
+			{ name: homeLabel, path: homePath },
+			{ name, path }
+		])
+	];
+
+	const faqSchema = buildFaqSchema(faqs);
+	if (faqSchema) {
+		schemas.push(faqSchema);
 	}
 
 	return schemas;

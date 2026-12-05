@@ -1,9 +1,10 @@
 <script>
 	import { afterNavigate } from '$app/navigation';
+	import { page } from '$app/stores';
 	import logo from '$lib/images/logo.svg';
 	import logoInvert from '$lib/images/logo-invert.svg';
 	import { dict } from '$lib/utils/dict';
-	import { getHomeAnchor } from '$lib/utils/i18n';
+	import { getHomeAnchor, getLocalizedRoute, normalizePath } from '$lib/utils/i18n';
 	import { getContext } from 'svelte';
 	import LanguageSelector from './LanguageSelector.svelte';
 	import ThemeSelector from './ThemeSelector.svelte';
@@ -16,6 +17,8 @@
 
 	$: glosary = dict[$lang];
 	$: homeHref = $lang === 'es' ? '/es' : '/';
+	$: marmoteoHref = getLocalizedRoute('/marmoteo', $lang);
+	$: isMarmoteoActive = normalizePath($page.url.pathname) === marmoteoHref;
 	$: menuMobileClass = openMenu ? 'menu-mobile' : 'menu-mobile-hidden';
 
 	const toggleMenu = () => {
@@ -47,6 +50,9 @@
 			<button type="button" aria-label={glosary.layout.close_menu_label} on:click={toggleMenu}>
 				<ArrowUp color={'var(--color-icon-primary)'} size={24} />
 			</button>
+			<a href={marmoteoHref} class="text-color-brand font-semibold" on:click={toggleMenu}>
+				{glosary.layout.nav_marmoteo}
+			</a>
 			<a href={getHomeAnchor($lang, 'work')} on:click={toggleMenu}>{glosary.layout.nav_item_1}</a>
 			<a href={getHomeAnchor($lang, 'achievements')} on:click={toggleMenu}>
 				{glosary.layout.nav_item_2}
@@ -101,6 +107,15 @@
 				</li>
 				<li class="px-4 py-6">
 					<a href={getHomeAnchor($lang, 'contact')}>{glosary.layout.nav_item_6}</a>
+				</li>
+				<li class="px-4 py-6">
+					<a
+						href={marmoteoHref}
+						class="text-color-brand font-semibold pb-0.5 border-b border-color-brand"
+						aria-current={isMarmoteoActive ? 'page' : undefined}
+					>
+						{glosary.layout.nav_marmoteo}
+					</a>
 				</li>
 			</ul>
 		</div>

@@ -6,6 +6,7 @@ export const SITE_URL = 'https://huskydevs.com';
  */
 export const ROUTE_PAIRS = [
 	{ en: '/', es: '/es' },
+	{ en: '/marmoteo', es: '/es/marmoteo' },
 	{ en: '/services/web-development', es: '/es/servicios/desarrollo-web' },
 	{ en: '/services/ecommerce', es: '/es/servicios/tiendas-online' },
 	{ en: '/services/apis-backend', es: '/es/servicios/apis-y-software-a-medida' },
