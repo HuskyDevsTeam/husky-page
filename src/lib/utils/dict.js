@@ -241,7 +241,7 @@ export const dict = {
 				overline: 'E-commerce',
 				imageAlt: 'Person paying online with a card and laptop for an e-commerce store',
 				techStack: ['SvelteKit', 'React', 'Node.js', 'PostgreSQL', 'Payment APIs', 'Product SEO'],
-				relatedProjects: ['jojostore', 'monstergarage'],
+				relatedProjects: ['jojostore'],
 				h1: 'Custom Online Stores Designed to Sell 24/7',
 				intro:
 					'We develop tailored e-commerce platforms that make browsing effortless on mobile and desktop, streamline inventory and order management, and connect seamlessly with your preferred payment and shipping workflows.',
@@ -290,7 +290,7 @@ export const dict = {
 					'MongoDB',
 					'Docker'
 				],
-				relatedProjects: ['contractor2000', 'libling'],
+				relatedProjects: ['monstergarage', 'contractor2000'],
 				h1: 'Scalable APIs, Databases & Custom Business Software',
 				intro:
 					'When off-the-shelf tools slow your team down, we engineer reliable backend architectures, REST APIs, and internal web systems that connect your data, automate workflows, and scale securely.',
@@ -338,7 +338,7 @@ export const dict = {
 					'UX/UI Prototyping',
 					'Node.js'
 				],
-				relatedProjects: ['tonito', 'jojostore'],
+				relatedProjects: ['tonito'],
 				h1: 'Custom iOS & Android Mobile Apps Built for Real Users',
 				intro:
 					'We design and develop custom mobile applications focused on intuitive user journeys, responsive interfaces, and rock-solid synchronization with your server APIs.',
@@ -660,7 +660,7 @@ export const dict = {
 					'Pasarelas de Pago',
 					'SEO de Catálogo'
 				],
-				relatedProjects: ['jojostore', 'monstergarage'],
+				relatedProjects: ['jojostore'],
 				h1: 'Tiendas Online a Medida Pensadas para Vender 24/7',
 				intro:
 					'Desarrollamos plataformas de comercio electrónico rápidas tanto en móvil como en escritorio, con gestión simple de inventario y pedidos, adaptadas a tus métodos de pago y despacho.',
@@ -709,7 +709,7 @@ export const dict = {
 					'MongoDB',
 					'Docker'
 				],
-				relatedProjects: ['contractor2000', 'libling'],
+				relatedProjects: ['monstergarage', 'contractor2000'],
 				h1: 'APIs Escalables, Bases de Datos y Software Empresarial a Medida',
 				intro:
 					'Cuando las herramientas genéricas frenan tu operación, desarrollamos arquitecturas de servidor, APIs REST y sistemas web internos que conectan tus datos y automatizan procesos de forma segura.',
@@ -757,7 +757,7 @@ export const dict = {
 					'Prototipado UX/UI',
 					'Node.js'
 				],
-				relatedProjects: ['tonito', 'jojostore'],
+				relatedProjects: ['tonito'],
 				h1: 'Aplicaciones Móviles iOS y Android Pensadas para tus Usuarios',
 				intro:
 					'Diseñamos y programamos aplicaciones móviles a medida con interfaces claras, flujos intuitivos y sincronización segura en tiempo real con tu backend.',

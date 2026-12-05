@@ -66,7 +66,7 @@
 	main {
 		margin: 0 auto;
 		box-sizing: border-box;
-		width: 100vw;
+		width: 100%;
 		display: flex;
 		flex-direction: column;
 		align-items: center;

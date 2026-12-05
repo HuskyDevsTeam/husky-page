@@ -15,10 +15,10 @@
 
 <section
 	id="hero"
-	class="bg-[url('/images/section_hero_background.webp')] bg-bottom md:bg-center bg-cover"
+	class="w-full bg-[url('/images/section_hero_background.webp')] bg-bottom md:bg-center bg-cover"
 >
 	<div
-		class="max-w-[1512px] w-screen relative flex justify-center items-center bg-[var(--color-mask-primary)] overflow-hidden"
+		class="w-full relative flex justify-center items-center bg-[var(--color-mask-primary)] overflow-hidden"
 	>
 		<div
 			class="flex flex-col xl:flex-row xl:items-center h-full w-full max-w-[1288px] z-10 pt-[100px]"
@@ -65,7 +65,7 @@
 					/>
 				</picture>
 				<div
-					class="absolute shape-color w-3/4 md:w-[480px] xl:w-[520px] h-[292px] md:h-[476px] xl:h-[800px] bottom-0 right-0 xl:-right-[112px]"
+					class="absolute shape-color w-3/4 md:w-[480px] xl:w-[100vw] h-[292px] md:h-[476px] xl:h-[800px] bottom-0 right-0 xl:right-auto xl:left-[calc(100%-408px)]"
 					aria-hidden="true"
 				></div>
 			</div>

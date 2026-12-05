@@ -255,7 +255,11 @@
 	{#if featuredProjects.length > 0}
 		<section class="flex flex-col gap-6">
 			<h2 class="headline-small-semibold text-color-primary">{common.relatedProjectsTitle}</h2>
-			<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+			<div
+				class={featuredProjects.length === 1
+					? 'grid grid-cols-1 max-w-[760px]'
+					: 'grid grid-cols-1 md:grid-cols-2 gap-6'}
+			>
 				{#each featuredProjects as project}
 					<div
 						class="rounded-xl overflow-hidden bg-[var(--color-surface-primary)] shadow-md flex flex-col sm:flex-row border border-color-primary"

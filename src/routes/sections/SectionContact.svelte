@@ -13,7 +13,10 @@
 	$: whatsappUrl = `https://wa.me/584120819758?text=${encodeURIComponent(glosary.section_0.whatsapp_text)}`;
 </script>
 
-<section id="contact" class="relative xl:h-[684px] md:min-h-[1040px] min-h-[780px] overflow-hidden">
+<section
+	id="contact"
+	class="relative w-full xl:h-[684px] md:min-h-[1040px] min-h-[780px] overflow-hidden"
+>
 	<div
 		class="absolute inset-0 overflow-hidden w-full h-full"
 		id="videoContainer"
@@ -35,7 +38,7 @@
 		</video>
 	</div>
 	<div
-		class="max-w-[1512px] w-screen h-full relative flex justify-center items-center bg-[var(--color-mask-primary)] overflow-hidden py-16 md:py-20 xl:px-20"
+		class="w-full h-full relative flex justify-center items-center bg-[var(--color-mask-primary)] overflow-hidden py-16 md:py-20 xl:px-20"
 	>
 		<div
 			class="flex flex-col xl:flex-row xl:items-center xl:gap-[110px] h-full w-full max-w-[1288px] z-10"
