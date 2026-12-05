@@ -31,6 +31,9 @@ export const dict = {
 			close_menu_label: 'Close navigation menu',
 			toggle_theme_label: 'Toggle color theme',
 			select_language_label: 'Select language',
+			language_suggestion_text: 'This page is also available in English.',
+			language_suggestion_action: 'View in English',
+			language_suggestion_dismiss: 'Stay on this version',
 			back_to_top_label: 'Back to top'
 		},
 		section_0: {
@@ -194,7 +197,7 @@ export const dict = {
 				metaDescription:
 					'We build fast, SEO-ready corporate websites and custom web applications designed to attract organic traffic and convert visitors into clients.',
 				overline: 'Web Development Service',
-				imageAlt: 'Custom responsive web development and UI illustration',
+				imageAlt: 'Software developer and UX designer collaborating on a web project',
 				techStack: ['SvelteKit', 'React', 'Vue', 'TypeScript', 'Tailwind CSS', 'Technical SEO'],
 				relatedProjects: ['contractor2000', 'libling'],
 				h1: 'Custom Web Development Built to Convert Clients',
@@ -236,7 +239,7 @@ export const dict = {
 				metaDescription:
 					'Launch a fast, conversion-focused online store with custom catalog management, mobile checkout, and payment integrations built by Husky Devs.',
 				overline: 'E-commerce Solutions',
-				imageAlt: 'Custom e-commerce and online store development illustration',
+				imageAlt: 'Person paying online with a card and laptop for an e-commerce store',
 				techStack: ['SvelteKit', 'React', 'Node.js', 'PostgreSQL', 'Payment APIs', 'Product SEO'],
 				relatedProjects: ['jojostore', 'monstergarage'],
 				h1: 'Custom Online Stores Designed to Sell 24/7',
@@ -278,7 +281,7 @@ export const dict = {
 				metaDescription:
 					'Scalable backend systems, REST APIs, databases, and internal automation software engineered with Node.js, Python/Django, Laravel, and PostgreSQL.',
 				overline: 'Backend & Custom Software',
-				imageAlt: 'Backend APIs, cloud servers, and database architecture illustration',
+				imageAlt: 'Backend software engineer coding APIs across dual monitors',
 				techStack: [
 					'Node.js',
 					'Python / Django',
@@ -327,7 +330,7 @@ export const dict = {
 				metaDescription:
 					'Custom iOS and Android mobile applications designed for usability, speed, and reliable backend integration. Turn your app idea into a launched product.',
 				overline: 'Mobile App Development',
-				imageAlt: 'iOS and Android custom mobile application illustration',
+				imageAlt: 'Person smiling while testing a mobile application on a smartphone',
 				techStack: [
 					'iOS & Android',
 					'REST APIs',
@@ -439,6 +442,9 @@ export const dict = {
 			close_menu_label: 'Cerrar menú de navegación',
 			toggle_theme_label: 'Cambiar tema de color',
 			select_language_label: 'Seleccionar idioma',
+			language_suggestion_text: 'Esta página también está disponible en español.',
+			language_suggestion_action: 'Ver en español',
+			language_suggestion_dismiss: 'Quedarme en esta versión',
 			back_to_top_label: 'Volver arriba'
 		},
 		section_0: {
@@ -603,7 +609,7 @@ export const dict = {
 				metaDescription:
 					'Diseñamos y desarrollamos páginas web rápidas, optimizadas para SEO en Google y enfocadas en convertir visitas en clientes reales para tu empresa.',
 				overline: 'Servicio de Desarrollo Web',
-				imageAlt: 'Ilustración de desarrollo web responsivo y diseño de interfaces',
+				imageAlt: 'Desarrollador y diseñadora colaborando en un proyecto web',
 				techStack: ['SvelteKit', 'React', 'Vue', 'TypeScript', 'Tailwind CSS', 'SEO Técnico'],
 				relatedProjects: ['contractor2000', 'libling'],
 				h1: 'Desarrollo Web Profesional Diseñado para Captar Clientes',
@@ -645,7 +651,7 @@ export const dict = {
 				metaDescription:
 					'Lanza tu tienda online rápida y optimizada para vender 24/7. Catálogo gestionable, experiencia móvil impecable e integración de pagos con Husky Devs.',
 				overline: 'Soluciones E-commerce',
-				imageAlt: 'Ilustración de tienda online y comercio electrónico a medida',
+				imageAlt: 'Persona comprando en línea con tarjeta y laptop en una tienda online',
 				techStack: [
 					'SvelteKit',
 					'React',
@@ -694,7 +700,7 @@ export const dict = {
 				metaDescription:
 					'Ingeniería de backend, APIs REST, bases de datos y sistemas internos a medida con Node.js, Python/Django, Laravel y PostgreSQL para automatizar tu empresa.',
 				overline: 'Backend y Software a Medida',
-				imageAlt: 'Ilustración de APIs, servidores en la nube y arquitectura de bases de datos',
+				imageAlt: 'Ingeniero backend programando APIs en una estación con doble monitor',
 				techStack: [
 					'Node.js',
 					'Python / Django',
@@ -743,7 +749,7 @@ export const dict = {
 				metaDescription:
 					'Creamos aplicaciones móviles a medida para iOS y Android conectadas a tus sistemas, enfocadas en experiencia de usuario, fluidez y estabilidad.',
 				overline: 'Desarrollo de Apps Móviles',
-				imageAlt: 'Ilustración de aplicaciones móviles iOS y Android a medida',
+				imageAlt: 'Persona usando una aplicación móvil desde un smartphone',
 				techStack: [
 					'iOS y Android',
 					'APIs REST',

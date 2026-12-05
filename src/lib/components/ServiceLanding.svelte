@@ -190,10 +190,10 @@
 							src={heroImage}
 							alt={service.imageAlt}
 							width="960"
-							height="540"
+							height="640"
 							fetchpriority="high"
 							decoding="async"
-							class="w-full aspect-[16/9] object-cover"
+							class="w-full aspect-[3/2] object-cover object-center"
 						/>
 						<div
 							class="p-4 md:p-5 bg-[var(--color-surface-primary)] border-t border-color-primary flex flex-col gap-3"
@@ -262,7 +262,9 @@
 					>
 						<img
 							src={project.image}
-							alt="{project.title} — {project.description}"
+							alt={lang === 'es'
+								? `Captura del proyecto ${project.title}`
+								: `${project.title} project screenshot`}
 							width="1024"
 							height="578"
 							loading="lazy"
@@ -347,10 +349,10 @@
 						src={other.image}
 						alt={other.title}
 						width="960"
-						height="540"
+						height="640"
 						loading="lazy"
 						decoding="async"
-						class="w-full aspect-[16/9] object-cover"
+						class="w-full aspect-[3/2] object-cover object-center"
 					/>
 					<div class="p-5 flex flex-col justify-between gap-4 grow">
 						<div class="flex flex-col gap-2">
